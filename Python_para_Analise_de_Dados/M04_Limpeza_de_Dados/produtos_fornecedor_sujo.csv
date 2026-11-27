@@ -1,0 +1,401 @@
+cod_fornecedor,descricao,departamento,preco_custo,embalagem,validade,ean
+F0001,Leite integral 1L Lavandê,,,1000g,14/10/2026,401854750269
+F0002,  sh 350ml tecnoplus   ,Higiene e Beleza,"R$ 9,59",2 l,24/05/2026,704432282357
+F0003,Toalha de banho Zenit,Casa e Utilidades,"R$ 24,60",1 kg,2026-01-16,870531751272
+F0004,CEBOLA KG NOBRE,Hortifruti,2.99,500G,2026-05-21,232654824520
+F0005,SUCO DE CAIXA 1L CASA FÁCIL,Bebidas,"R$ 5,52",500 g,13/09/2026,960702321251
+F0006,Boneca Sol Nascente,Brinquedos e Papelaria,"R$ 39,99",500G,2027-02-03,109415554832
+F0007,Linguiça kg Lavandê,Açougue e Peixaria,,"1,5 L",Jan/2026,311213923272
+F0008,LARANJA KG LAVANDÊ,Hortifruti,"R$ 3,15",1 kg,12/02/2027,654591906735
+F0009,Desinfetante 1L Boa Mesa,Limpeza,"R$ 5,20",500 g,Jul/2026,803028051463
+F0010,Achocolatado 400g Aurora,Mercearia,5.28,"1,5 L",2026-03-12,
+F0011,Queijo mussarela kg Prime,Laticínios e Frios,"R$ 33,64",2 l,2026-02-18,424031540234
+F0012,Refrigerante 2L Nutrimax,Bebidas,"R$ 7,26",2L,07/12/2026,166423330632
+F0013,ARROZ 5KG VALE VERDE,Mercearia,18.12,"0,5kg",Nov/2026,
+F0014,  Creme dental 90g Tropical   ,Higiene e Beleza,"R$ 2,67",1 kg,02/02/2026,
+F0015,MOLHO DE TOMATE 340G DOCE LAR,Mercearia,"R$ 2,73","1,5 L",2026-08-04,10489608209
+F0016,Bolo caseiro 400g TecnoPlus,Padaria,"R$ 10,24","0,5kg",2026-01-06,300417839046
+F0017,LENÇOL CASAL BOA MESA,Casa e Utilidades,62.28,2 l,2026-10-18,615873563355
+F0018,  Cerveja lata 350ml TecnoPlus   ,Bebidas,2.32,"0,5kg",06/12/2026,541650657321
+F0019,JOGO DE PANELAS BOA MESA,Casa e Utilidades,"R$ 174,65",1000g,15/02/2026,69698774140
+F0020,Shampoo 350ml TecnoPlus,Higiene e Beleza,,500G,2026-08-21,378125558367
+F0021,LEITE EM PÓ 400G CASA FÁCIL,Mercearia,"R$ 14,27",500 g,2027-01-02,427085837900
+F0022,MANTEIGA 200G DOCE LAR,Laticínios e Frios,"R$ 8,95",500G,2026-11-08,226291164295
+F0023,Cereal matinal 300g Boa Mesa,Mercearia,"R$ 10,71",2L,23/12/2026,745511159609
+F0024,Esponja multiuso Lavandê,Limpeza,"R$ 2,53",500 g,25/11/2026,751997655163
+F0025,  NOTEBOOK AURORA   ,Eletrônicos,"R$ 2689,58","0,5kg",2026-05-12,682993426558
+F0026,água sanitária 2l tecnoplus,Limpeza,"R$ 5,78",1 kg,01/12/2026,904156553885
+F0027,QUEIJO MUSSARELA KG PRIME,Laticínios e Frios,"R$ 37,76",500 g,2026-08-16,558896062482
+F0028,arroz 5kg nobre,Mercearia,"R$ 22,90",500G,04/01/2027,703673744299
+F0029,GARRAFA TÉRMICA TROPICAL,Casa e Utilidades,41.54,1000g,2026-05-13,657317749343
+F0030,Cenoura kg Campo Bom,,3.96,2 l,21/08/2026,
+F0031,Laranja kg Nutrimax,Hortifruti,2.68,500G,17/11/2026,
+F0032,caderno prime,Brinquedos e Papelaria,15.74,500G,13/01/2026,92688524871
+F0033,CEREAL MATINAL 300G TECNOPLUS,Mercearia,7.73,500G,2026-05-08,288004083204
+F0034,Pão francês kg Lavandê,Padaria,10.88,2 l,14/03/2026,552410318762
+F0035,Smartphone TecnoPlus,Eletrônicos,,500G,2026-11-03,537865829212
+F0036,Air fryer Vale Verde,Eletrodomésticos,316.32,"0,5kg",May/2026,709335827546
+F0037,  BANANA KG LAVANDÊ   ,,3.33,350 ml,04/05/2026,940648477207
+F0038,Desodorante 150ml Tropical,Higiene e Beleza,,500 g,2026-02-07,871969412470
+F0039,  sab. 90g aurora   ,Higiene e Beleza,"R$ 2,15","1,5 L",27/11/2026,
+F0040,Pão de forma 500g Prime,Padaria,7.02,350 ml,13/07/2026,
+F0041,tilápia filé kg prime,Açougue e Peixaria,20.27,1 kg,2026-08-05,274463934092
+F0042,  Ventilador Campo Bom   ,Eletrodomésticos,156.69,1 kg,2026-07-06,460574136306
+F0043,MOLHO DE TOMATE 340G AURORA,Mercearia,"R$ 2,15",2 l,Jul/2026,857866680515
+F0044,fralda descartável pacote tecnoplus,Higiene e Beleza,"R$ 27,79",1 kg,13/01/2026,139268064548
+F0045,Fralda descartável pacote TecnoPlus,Higiene e Beleza,,2 l,Dec/2026,650966098896
+F0046,Tênis Casa Fácil,Vestuário,"R$ 143,67","1,5 L",2026-01-20,440111890155
+F0047,cerveja lata 350ml tecnoplus,,"R$ 2,67",500G,15/03/2026,879638567692
+F0048,Toalha de banho Aurora,Casa e Utilidades,"R$ 37,36","0,5kg",2026-02-13,469776906735
+F0049,geladeira frost free tropical,Eletrodomésticos,"R$ 2662,55",2 l,2026-12-07,14044514964
+F0050,FONE BLUETOOTH NUTRIMAX,Eletrônicos,"R$ 84,12",500 g,Sep/2026,868099611980
+F0051,toalha de banho nobre,Casa e Utilidades,"R$ 32,77",2L,24/06/2026,656336605540
+F0052,Creme dental 90g Prime,Higiene e Beleza,3.69,350 ml,13/06/2026,82481929533
+F0053,Smartphone TecnoPlus,Eletrônicos,"R$ 770,42",2L,2026-11-23,430856563318
+F0054,batata kg lavandê,Hortifruti,4.08,500 g,31/03/2026,775773259996
+F0055,SUCO DE CAIXA 1L ZENIT,Bebidas,,"1,5 L",2026-10-09,199137259070
+F0056,LINGUIÇA KG AURORA,Açougue e Peixaria,,2L,24/11/2026,272719745009
+F0057,CEREAL MATINAL 300G PRIME,Mercearia,"R$ 8,11","1,5 L",15/06/2026,580894787432
+F0058,Ração para cães 10kg Vale Verde,Pet,116.39,500G,2026-09-10,204860341429
+F0059,DESINFETANTE 1L VALE VERDE,,"R$ 4,79",2L,21/12/2026,133138485731
+F0060,Boneca Nutrimax,Brinquedos e Papelaria,"R$ 44,03",350 ml,23/01/2027,980413803717
+F0061,Cerveja lata 350ml Doce Lar,Bebidas,2.35,2L,2026-02-20,82380742935
+F0062,  Sabão em pó 1kg Tropical   ,Limpeza,"R$ 7,35","1,5 L",2026-08-02,863902360880
+F0063,  cerveja lata 350ml doce lar   ,Bebidas,2.79,"0,5kg",07/10/2026,909985230619
+F0064,banana kg vale verde,Hortifruti,3.07,2L,2026-05-22,514863950169
+F0065,RAÇÃO PARA CÃES 10KG VALE VERDE,Pet,"R$ 99,13",2L,25/02/2026,386248940859
+F0066,Biscoito recheado 140g Doce Lar,Mercearia,"R$ 2,21",1000g,2027-01-08,667430567439
+F0067,TOMATE KG BOA MESA,,5.84,1000g,24/01/2026,356524283826
+F0068,Açúcar 1kg Zenit,Mercearia,3.04,350 ml,2026-02-07,813035919579
+F0069,Queijo mussarela kg Aurora,,19.52,350 ml,11/01/2026,16624820959
+F0070,REFRIG 2L Aurora,Bebidas,5.30,500 g,2026-09-19,859425323361
+F0071,JOGO DE PANELAS SOL NASCENTE,Casa e Utilidades,143.15,2L,May/2026,154754703736
+F0072,Tilápia filé kg Prime,Açougue e Peixaria,24.74,350 ml,04/10/2026,889245020686
+F0073,  Desodorante 150ml Tropical   ,Higiene e Beleza,"R$ 8,07","1,5 L",2026-02-13,394153338331
+F0074,IOGURTE 170G TECNOPLUS,Laticínios e Frios,2.87,350 ml,Aug/2026,70515634988
+F0075,  Kit de canetas Campo Bom   ,Brinquedos e Papelaria,10.82,500 g,2027-01-13,349890611761
+F0076,  Cerveja lata 350ml Doce Lar   ,Bebidas,2.90,"1,5 L",05/09/2026,29221730445
+F0077,ATUM EM LATA 170G DOCE LAR,Mercearia,,500 g,2026-12-20,
+F0078,Boneca Sol Nascente,,40.37,"0,5kg",10/12/2026,852603564234
+F0079,Ferro de passar Aurora,Eletrodomésticos,,500G,19/11/2026,716980314391
+F0080,  ENERGÉTICO 250ML CASA FÁCIL   ,,"R$ 6,42","1,5 L",2026-09-14,470194416577
+F0081,CREME DENTAL 90G PRIME,Higiene e Beleza,,1000g,16/02/2027,457747090631
+F0082,Pão de forma 500g Campo Bom,Padaria,"R$ 7,33",2L,08/03/2026,189447146571
+F0083,Fone Bluetooth Aurora,Eletrônicos,75.19,2L,19/07/2026,317127050973
+F0084,smart tv 50 polegadas sol nascente,,"R$ 1243,91",1000g,2026-12-31,
+F0085,areia higiênica 4kg tecnoplus,Pet,19.00,1 kg,Jul/2026,470116156478
+F0086,leite em pó 400g tropical,Mercearia,13.36,500 g,12/11/2026,49436576491
+F0087,Shampoo 350ml Tropical,Higiene e Beleza,"R$ 12,41","0,5kg",07/12/2026,486568969627
+F0088,batata kg boa mesa,Hortifruti,"R$ 3,05","1,5 L",18/05/2026,717917901406
+F0089,Queijo mussarela kg Campo Bom,Laticínios e Frios,"R$ 24,92",350 ml,2026-01-25,913502775248
+F0090,  CAFÉ 500G TROPICAL   ,Mercearia,"R$ 16,93",500G,09/06/2026,660951137130
+F0091,requeijão 200g nutrimax,Laticínios e Frios,"R$ 4,50",1 kg,10/05/2026,705015664509
+F0092,arroz 5kg vale verde,Mercearia,"R$ 17,63","0,5kg",14/10/2026,218820168137
+F0093,Hambúrguer congelado 672g TecnoPlus,,11.35,"0,5kg",2026-08-15,801895760425
+F0094,Queijo mussarela kg Prime,Laticínios e Frios,,"0,5kg",18/06/2026,700401003454
+F0095,GELADEIRA FROST FREE BOA MESA,Eletrodomésticos,"R$ 2770,15",500G,07/02/2026,88126144976
+F0096,Tomate kg Nutrimax,Hortifruti,"R$ 5,10","1,5 L",06/12/2026,609296768768
+F0097,refrigerante 2l nutrimax,Bebidas,5.95,350 ml,Apr/2026,173825231792
+F0098,liquidificador lavandê,Eletrodomésticos,"R$ 117,13",2L,23/02/2027,450444199001
+F0099,  Laranja kg Vale Verde   ,Hortifruti,"R$ 2,06",1000g,17/07/2026,814681391808
+F0100,SH 350ml TecnoPlus,Higiene e Beleza,"R$ 11,17",500 g,2026-10-22,460870264495
+F0101,Cereal matinal 300g Boa Mesa,Mercearia,"R$ 9,38",2L,Jan/2027,559676050336
+F0102,BONECA SOL NASCENTE,,"R$ 45,64",1 kg,2026-10-15,336278978986
+F0103,BATATA KG BOA MESA,Hortifruti,3.71,"0,5kg",2026-12-08,360593342789
+F0104,Bolo caseiro 400g Campo Bom,,"R$ 12,09",1 kg,10/02/2027,46017346601
+F0105,garrafa térmica tecnoplus,Casa e Utilidades,37.58,"0,5kg",05/11/2026,335061894932
+F0106,  açúcar 1kg lavandê   ,Mercearia,"R$ 3,85",2L,2026-08-23,
+F0107,  CREME DENTAL 90G AURORA   ,Higiene e Beleza,"R$ 4,55",500G,Oct/2026,
+F0108,AÇÚCAR 1KG TECNOPLUS,Mercearia,4.70,1000g,06/12/2026,155524120772
+F0109,Atum em lata 170g Sol Nascente,Mercearia,"R$ 5,43","0,5kg",03/10/2026,386329634429
+F0110,  Pão francês kg Nutrimax   ,Padaria,"R$ 13,85",500 g,2027-01-05,222424476640
+F0111,Mochila escolar Prime,Brinquedos e Papelaria,"R$ 78,38",500 g,30/06/2026,487592210579
+F0112,Banana kg Doce Lar,Hortifruti,3.59,1 kg,24/02/2026,455355752859
+F0113,Cenoura kg Campo Bom,Hortifruti,3.12,500G,2026-06-15,
+F0114,PÃO DE FORMA 500G PRIME,Padaria,"R$ 5,50",1 kg,08/05/2026,205157997385
+F0115,AÇÚCAR 1KG LAVANDÊ,Mercearia,"R$ 3,77",350 ml,2026-06-19,849563456961
+F0116,  REFRIGERANTE 2L NUTRIMAX   ,Bebidas,"R$ 7,41",1000g,2026-03-22,446802972637
+F0117,  sabão em pó 1kg aurora   ,Limpeza,9.33,2L,Feb/2027,
+F0118,CARNE SUÍNA KG ZENIT,Açougue e Peixaria,"R$ 15,87",350 ml,2026-02-06,278483362410
+F0119,BISC recheado 140g TecnoPlus,Mercearia,3.20,1 kg,Oct/2026,853398465835
+F0120,meia (kit) sol nascente,Vestuário,17.65,"1,5 L",05/01/2027,608745933342
+F0121,Feijão 1kg Vale Verde,Mercearia,"R$ 7,86",1000g,2026-10-03,537487742158
+F0122,Leite em pó 400g Nobre,Mercearia,15.70,"0,5kg",May/2026,374436434342
+F0123,  SAL 1KG SOL NASCENTE   ,Mercearia,"R$ 1,67",1 kg,2027-02-18,71289665736
+F0124,  ARROZ 5KG BOA MESA   ,,"R$ 17,76",2 l,Oct/2026,254762539211
+F0125,Garrafa térmica TecnoPlus,Casa e Utilidades,29.04,"1,5 L",03/02/2027,498728502242
+F0126,cafeteira elétrica aurora,Eletrodomésticos,,"1,5 L",27/08/2026,10088320226
+F0127,Molho de tomate 340g Aurora,Mercearia,"R$ 2,07","1,5 L",2026-01-11,733586005319
+F0128,Quebra-cabeça Zenit,Brinquedos e Papelaria,"R$ 49,41",1 kg,Jan/2026,165347354175
+F0129,Sabão em pó 1kg Casa Fácil,Limpeza,6.73,2 l,24/05/2026,309851635953
+F0130,Queijo mussarela kg Campo Bom,Laticínios e Frios,"R$ 28,10",2 l,13/03/2026,325222060212
+F0131,  Air fryer Doce Lar   ,Eletrodomésticos,"R$ 410,95",2L,2026-06-04,586207211760
+F0132,Presunto kg TecnoPlus,Laticínios e Frios,"R$ 29,04",350 ml,Sep/2026,911115876146
+F0133,  Air fryer Vale Verde   ,Eletrodomésticos,"R$ 377,75",350 ml,Dec/2026,
+F0134,  Banana kg Nobre   ,Hortifruti,"R$ 3,63",2L,2026-04-17,528675146452
+F0135,Feijão 1kg Zenit,Mercearia,"R$ 5,62",2 l,2026-11-23,369276646149
+F0136,MOCHILA ESCOLAR PRIME,Brinquedos e Papelaria,"R$ 92,96",500 g,07/01/2027,
+F0137,NOTEBOOK PRIME,Eletrônicos,"R$ 2132,66","0,5kg",Feb/2027,124035589728
+F0138,FARINHA DE TRIGO 1KG SOL NASCENTE,,3.71,500 g,Nov/2026,227794304422
+F0139,HAMBÚRGUER CONGELADO 672G SOL NASCENTE,Açougue e Peixaria,"R$ 14,92",500 g,2026-12-25,17302609314
+F0140,  SMARTPHONE TECNOPLUS   ,Eletrônicos,"R$ 718,62","0,5kg",May/2026,939464872261
+F0141,cerveja lata 350ml casa fácil,Bebidas,"R$ 2,89",500G,06/01/2027,
+F0142,Tomate kg Campo Bom,Hortifruti,6.72,"1,5 L",2026-05-03,00552407041
+F0143,SAB. 90G PRIME,Higiene e Beleza,"R$ 1,53","0,5kg",25/01/2027,285140017264
+F0144,Pão francês kg Nutrimax,Padaria,,500 g,04/09/2026,248857528951
+F0145,  Garrafa térmica Tropical   ,Casa e Utilidades,"R$ 46,09",500G,2026-09-19,503145408096
+F0146,Caderno Prime,Brinquedos e Papelaria,"R$ 15,82","1,5 L",20/07/2026,384727518487
+F0147,  Sal 1kg Doce Lar   ,Mercearia,,2 l,2026-10-22,230910637021
+F0148,LEITE EM PÓ 400G NUTRIMAX,Mercearia,"R$ 13,46",500G,07/02/2026,704142858755
+F0149,Cebola kg Prime,Hortifruti,3.01,500 g,29/09/2026,449441370583
+F0150,mochila escolar aurora,Brinquedos e Papelaria,99.62,"1,5 L",Jan/2027,138678196159
+F0151,molho de tomate 340g casa fácil,Mercearia,"R$ 2,98",500 g,27/07/2026,186993321339
+F0152,SMART TV 50 POLEGADAS TROPICAL,Eletrônicos,"R$ 1842,00",1 kg,2026-06-10,442774333533
+F0153,  Calça jeans Boa Mesa   ,Vestuário,"R$ 86,93",1000g,03/12/2026,
+F0154,  Hambúrguer congelado 672g Campo Bom   ,Açougue e Peixaria,"R$ 15,67","1,5 L",15/06/2026,911908258856
+F0155,SAL 1KG BOA MESA,Mercearia,"R$ 1,62","1,5 L",29/01/2027,712944548555
+F0156,  AIR FRYER DOCE LAR   ,Eletrodomésticos,316.83,350 ml,06/09/2026,204683644448
+F0157,LENÇOL CASAL BOA MESA,Casa e Utilidades,64.85,"1,5 L",26/01/2026,207245762059
+F0158,Tilápia filé kg Nutrimax,Açougue e Peixaria,16.80,350 ml,25/12/2026,06207371488
+F0159,air fryer vale verde,Eletrodomésticos,"R$ 383,85",1000g,2026-03-12,616111158598
+F0160,Caixa de som Casa Fácil,Eletrônicos,"R$ 286,86",2L,2027-02-17,759894812315
+F0161,  ração para cães 10kg vale verde   ,Pet,112.90,1000g,2026-05-07,599035879502
+F0162,  ACHOCOLATADO 400G AURORA   ,Mercearia,"R$ 5,59",500 g,03/04/2026,700774012243
+F0163,SMART TV 50 POLEGADAS CASA FÁCIL,,"R$ 1569,20",1000g,17/09/2026,983698762381
+F0164,BOLO CASEIRO 400G CAMPO BOM,Padaria,"R$ 11,53",500 g,2026-11-30,
+F0165,CARNE SUÍNA KG DOCE LAR,Açougue e Peixaria,12.29,500 g,27/03/2026,802538625813
+F0166,Cerveja lata 350ml Doce Lar,Bebidas,"R$ 2,19",500 g,Apr/2026,18393501351
+F0167,LARANJA KG NUTRIMAX,Hortifruti,"R$ 2,79",2 l,31/01/2026,
+F0168,Bolo caseiro 400g Campo Bom,Padaria,10.44,2 l,May/2026,778757044374
+F0169,ACHOCOLATADO 400G NOBRE,Mercearia,"R$ 5,08","0,5kg",2026-04-27,639832944450
+F0170,macarrão 500g casa fácil,Mercearia,3.44,500G,2026-07-15,553289369235
+F0171,Smart TV 50 polegadas Sol Nascente,,,500 g,2026-01-27,920024145495
+F0172,Boneca Sol Nascente,Brinquedos e Papelaria,"R$ 43,33",500 g,11/09/2026,82266923763
+F0173,  Smart TV 50 polegadas Tropical   ,Eletrônicos,"R$ 1574,45",2 l,18/12/2026,271986058799
+F0174,Sabonete 90g Vale Verde,Higiene e Beleza,"R$ 1,95","1,5 L",2026-05-24,223202294323
+F0175,Sal 1kg Boa Mesa,Mercearia,1.69,500G,24/01/2026,537887659573
+F0176,  IOGURTE 170G VALE VERDE   ,Laticínios e Frios,"R$ 2,14",2 l,Dec/2026,334267548632
+F0177,Macarrão 500g Casa Fácil,Mercearia,"R$ 3,25",1 kg,17/12/2026,233786617782
+F0178,Papel higiênico 12 rolos Doce Lar,Higiene e Beleza,"R$ 19,59",500 g,17/11/2026,842748137357
+F0179,Leite em pó 400g Casa Fácil,Mercearia,"R$ 12,62","0,5kg",Jul/2026,215842908582
+F0180,Creme dental 90g Nobre,Higiene e Beleza,2.91,1000g,25/10/2026,
+F0181,Creme dental 90g Nobre,Higiene e Beleza,"R$ 2,96",1 kg,28/02/2026,325376339767
+F0182,Queijo mussarela kg Campo Bom,Laticínios e Frios,"R$ 29,22",1 kg,2026-11-30,348750065165
+F0183,GARRAFA TÉRMICA TECNOPLUS,Casa e Utilidades,30.36,500 g,2026-09-17,93243166366
+F0184,arroz 5kg boa mesa,Mercearia,"R$ 14,93",500 g,11/01/2026,981196612578
+F0185,Ventilador Nutrimax,Eletrodomésticos,"R$ 108,45",2 l,2027-02-18,883562615863
+F0186,  ENERGÉTICO 250ML AURORA   ,Bebidas,,350 ml,25/12/2026,101477242873
+F0187,FEIJÃO 1KG VALE VERDE,Mercearia,"R$ 7,14","0,5kg",22/07/2026,323339489522
+F0188,TOALHA DE BANHO NOBRE,Casa e Utilidades,"R$ 28,62",2 l,08/06/2026,283106771482
+F0189,  MANTEIGA 200G DOCE LAR   ,Laticínios e Frios,"R$ 7,54",2L,20/02/2026,
+F0190,Atum em lata 170g Sol Nascente,Mercearia,"R$ 5,70","1,5 L",2026-05-26,954776845994
+F0191,Kit de canetas Casa Fácil,Brinquedos e Papelaria,"R$ 10,01",500G,Mar/2026,346455403379
+F0192,Molho de tomate 340g Vale Verde,Mercearia,"R$ 2,76",1000g,2026-06-20,264538208178
+F0193,  Macarrão 500g Zenit   ,Mercearia,"R$ 4,49",500 g,21/04/2026,669615956045
+F0194,SAB. 90g Aurora,Higiene e Beleza,"R$ 2,16",2 l,15/04/2026,66598510059
+F0195,LENÇOL CASAL VALE VERDE,Casa e Utilidades,"R$ 63,19",500G,2026-11-06,660673245222
+F0196,  carne bovina kg casa fácil   ,Açougue e Peixaria,"R$ 28,31","1,5 L",2026-05-16,532719516762
+F0197,  Alface unidade Sol Nascente   ,Hortifruti,,350 ml,19/01/2026,08914566827
+F0198,AIR FRYER VALE VERDE,Eletrodomésticos,"R$ 417,99",500 g,25/01/2026,419477842267
+F0199,Garrafa térmica Tropical,Casa e Utilidades,"R$ 43,21","0,5kg",24/11/2026,
+F0200,CAFÉ 500G CAMPO BOM,Mercearia,,"1,5 L",21/04/2026,88116724129
+F0201,MANTEIGA 200G TECNOPLUS,Laticínios e Frios,"R$ 8,13",500G,26/02/2026,699528648464
+F0202,Linguiça kg Prime,Açougue e Peixaria,"R$ 14,59",2L,Nov/2026,686681271027
+F0203,Liquidificador Lavandê,Eletrodomésticos,99.61,2 l,21/04/2026,77226861723
+F0204,  Esponja multiuso Nutrimax   ,Limpeza,2.16,2 l,24/01/2026,899316262917
+F0205,papel higiênico 12 rolos doce lar,Higiene e Beleza,"R$ 16,07",1000g,2026-08-28,33117816342
+F0206,Papel higiênico 12 rolos Nutrimax,Higiene e Beleza,"R$ 15,55",500 g,01/03/2026,171295404344
+F0207,  Cerveja long neck 355ml TecnoPlus   ,Bebidas,3.65,2 l,2026-06-24,227165322199
+F0208,Iogurte 170g Boa Mesa,Laticínios e Frios,2.17,2 l,11/04/2026,860209233300
+F0209,PRESUNTO KG TECNOPLUS,Laticínios e Frios,,2L,28/05/2026,894219464656
+F0210,ATUM EM LATA 170G SOL NASCENTE,Mercearia,7.08,500G,05/07/2026,14021681389
+F0211,Cereal matinal 300g Boa Mesa,Mercearia,"R$ 9,85","0,5kg",2026-01-12,538924385640
+F0212,Laranja kg Lavandê,Hortifruti,"R$ 3,22",2L,07/02/2027,803676067782
+F0213,  Molho de tomate 340g Aurora   ,,1.82,500G,May/2026,307799406327
+F0214,Caixa de som Doce Lar,Eletrônicos,183.84,1 kg,2026-01-31,16260394024
+F0215,MOLHO DE TOMATE 340G CASA FÁCIL,Mercearia,2.94,"0,5kg",09/05/2026,639908078973
+F0216,Energético 250ml Aurora,Bebidas,"R$ 7,25",1 kg,17/04/2026,125666311840
+F0217,  ÁGUA SANITÁRIA 2L TECNOPLUS   ,Limpeza,"R$ 5,88",1000g,Dec/2026,85193391613
+F0218,  Areia higiênica 4kg Vale Verde   ,,12.22,500 g,2026-01-29,579752312281
+F0219,CAIXA DE SOM DOCE LAR,Eletrônicos,"R$ 211,60",500 g,Sep/2026,757291728108
+F0220,Hambúrguer congelado 672g Campo Bom,Açougue e Peixaria,16.78,350 ml,2026-04-10,244422097401
+F0221,Sal 1kg Aurora,Mercearia,"R$ 1,65",2L,Jan/2026,252284656881
+F0222,SH 350ml Prime,Higiene e Beleza,"R$ 11,30",500G,23/08/2026,677438483425
+F0223,QUEIJO MUSSARELA KG AURORA,Laticínios e Frios,"R$ 20,15",500 g,Sep/2026,993595152176
+F0224,Energético 250ml Aurora,Bebidas,"R$ 5,92",1000g,2026-03-06,892876879773
+F0225,MOLHO DE TOMATE 340G DOCE LAR,Mercearia,2.38,2L,08/12/2026,668182799503
+F0226,  Molho de tomate 340g Doce Lar   ,Mercearia,"R$ 3,04",350 ml,2026-08-15,
+F0227,  AÇÚCAR 1KG TECNOPLUS   ,Mercearia,3.75,1 kg,2026-06-07,597056879008
+F0228,  ÓLEO DE SOJA 900ML BOA MESA   ,Mercearia,"R$ 4,19",1 kg,2026-03-24,572494817456
+F0229,FRALDA DESCARTÁVEL PACOTE LAVANDÊ,Higiene e Beleza,"R$ 34,73","1,5 L",2026-09-10,32600166820
+F0230,Suco de caixa 1L Vale Verde,Bebidas,"R$ 6,10",1 kg,2026-08-11,333143679671
+F0231,Laranja kg Vale Verde,,2.58,"1,5 L",2027-02-10,77906258337
+F0232,AÇÚCAR 1KG ZENIT,Mercearia,"R$ 2,78",500G,2026-12-06,438965342593
+F0233,Ração para cães 10kg Tropical,Pet,"R$ 83,32",350 ml,2026-05-14,30789136049
+F0234,Geladeira frost free Nutrimax,Eletrodomésticos,"R$ 2299,35",500 g,31/01/2026,895883137456
+F0235,  Leite em pó 400g Nutrimax   ,Mercearia,"R$ 12,93",2 l,30/10/2026,389261807545
+F0236,SMARTPHONE ZENIT,Eletrônicos,"R$ 1028,47",500G,May/2026,520870597222
+F0237,  CADERNO ZENIT   ,Brinquedos e Papelaria,12.01,500G,2027-01-25,231952589417
+F0238,Laranja kg Doce Lar,Hortifruti,,1000g,30/04/2026,599600538356
+F0239,Leite em pó 400g Tropical,Mercearia,12.43,1 kg,2026-05-18,674174534980
+F0240,achocolatado 400g nobre,Mercearia,6.39,1000g,Oct/2026,55810413174
+F0241,Tomate kg Nutrimax,,"R$ 4,76",2L,11/03/2026,
+F0242,  manteiga 200g campo bom   ,Laticínios e Frios,"R$ 10,40",500G,23/09/2026,557415874249
+F0243,Lençol casal Boa Mesa,Casa e Utilidades,"R$ 68,19",2L,29/06/2026,926721499619
+F0244,  AREIA HIGIÊNICA 4KG VALE VERDE   ,Pet,12.90,1 kg,2026-08-08,501925863297
+F0245,  LENÇOL CASAL VALE VERDE   ,,"R$ 52,55",500 g,22/01/2026,778266803269
+F0246,Garrafa térmica Sol Nascente,Casa e Utilidades,,500 g,2026-12-23,280687675477
+F0247,  Queijo mussarela kg Prime   ,Laticínios e Frios,"R$ 33,74",1000g,07/05/2026,609760958340
+F0248,TOALHA DE BANHO ZENIT,Casa e Utilidades,"R$ 24,84",2 l,2026-06-09,68454418000
+F0249,  Shampoo 350ml Casa Fácil   ,Higiene e Beleza,11.56,"1,5 L",20/09/2026,922120463880
+F0250,  atum em lata 170g casa fácil   ,Mercearia,5.15,500G,17/06/2026,
+F0251,Pão de forma 500g Campo Bom,Padaria,"R$ 5,52",1 kg,Feb/2026,299078315250
+F0252,  hambúrguer congelado 672g sol nascente   ,Açougue e Peixaria,"R$ 16,08","1,5 L",13/01/2027,276651794527
+F0253,  Linguiça kg Aurora   ,Açougue e Peixaria,"R$ 14,75",500G,2027-01-21,634054757198
+F0254,Toalha de banho Aurora,Casa e Utilidades,"R$ 29,01",2L,18/01/2026,531432768672
+F0255,  ração para cães 10kg tropical   ,Pet,77.54,350 ml,01/03/2026,
+F0256,RAÇÃO PARA CÃES 10KG TROPICAL,Pet,,2L,Feb/2027,797297709757
+F0257,sal 1kg sol nascente,Mercearia,1.54,1 kg,13/01/2027,18624860469
+F0258,Água sanitária 2L Sol Nascente,Limpeza,3.96,2L,06/03/2026,932156497442
+F0259,TOALHA DE BANHO NOBRE,Casa e Utilidades,26.78,500 g,2026-07-22,31613765910
+F0260,Boneca Nutrimax,Brinquedos e Papelaria,"R$ 35,36",2L,26/06/2026,805168942261
+F0261,Lençol casal Vale Verde,Casa e Utilidades,65.20,"0,5kg",2026-11-22,714012317727
+F0262,  Arroz 5kg Boa Mesa   ,Mercearia,"R$ 17,76",2 l,01/11/2026,741868029837
+F0263,FRALDA DESCARTÁVEL PACOTE TECNOPLUS,Higiene e Beleza,,1 kg,05/01/2026,370332701653
+F0264,LENÇOL CASAL TECNOPLUS,Casa e Utilidades,"R$ 82,83",2 l,20/01/2026,592656159013
+F0265,  Notebook Sol Nascente   ,Eletrônicos,1579.04,"1,5 L",2026-08-03,818140961067
+F0266,  BISCOITO RECHEADO 140G PRIME   ,,"R$ 3,01",2 l,26/03/2026,07223037162
+F0267,GELADEIRA FROST FREE BOA MESA,Eletrodomésticos,"R$ 2901,15",500 g,2026-09-05,552419098508
+F0268,Maçã kg Vale Verde,,7.89,"0,5kg",09/07/2026,836269417950
+F0269,MICRO-ONDAS BOA MESA,,507.21,"1,5 L",2027-02-15,171659057841
+F0270,laranja kg doce lar,Hortifruti,,2 l,30/05/2026,687768679947
+F0271,MICRO-ONDAS CASA FÁCIL,Eletrodomésticos,,2 l,2026-12-25,423175859085
+F0272,  SAL 1KG PRIME   ,Mercearia,"R$ 2,00","0,5kg",06/03/2026,978271739262
+F0273,Areia higiênica 4kg Vale Verde,Pet,"R$ 13,45",2L,2026-12-07,54708639309
+F0274,CEREAL MATINAL 300G TECNOPLUS,Mercearia,8.06,1 kg,Sep/2026,171483097937
+F0275,  Leite em pó 400g Nutrimax   ,Mercearia,,500 g,30/03/2026,243906973804
+F0276,garrafa térmica sol nascente,Casa e Utilidades,,500 g,10/02/2026,175058712811
+F0277,areia higiênica 4kg vale verde,Pet,"R$ 12,61","1,5 L",18/11/2026,14915008885
+F0278,CADERNO DOCE LAR,Brinquedos e Papelaria,,1000g,02/09/2026,85260609785
+F0279,alface unidade sol nascente,Hortifruti,2.25,2 l,01/05/2026,54776572995
+F0280,  Requeijão 200g Nutrimax   ,Laticínios e Frios,,1000g,22/10/2026,650970868491
+F0281,  ALFACE UNIDADE SOL NASCENTE   ,Hortifruti,,"0,5kg",14/04/2026,138471167796
+F0282,  Cebola kg Nobre   ,Hortifruti,3.21,1 kg,10/01/2026,12016092429
+F0283,tomate kg tecnoplus,Hortifruti,"R$ 5,42",1 kg,09/12/2026,95983428366
+F0284,  DET. 500ML TROPICAL   ,Limpeza,"R$ 2,28",1 kg,2026-11-29,348818988540
+F0285,  PÃO DE FORMA 500G CAMPO BOM   ,Padaria,"R$ 7,35",1000g,2026-07-20,
+F0286,Alface unidade Doce Lar,Hortifruti,,"0,5kg",2027-01-08,28330677937
+F0287,ALFACE UNIDADE SOL NASCENTE,Hortifruti,"R$ 2,19",1 kg,2026-10-02,508569566141
+F0288,Tênis Campo Bom,Vestuário,167.46,2 l,04/02/2027,159116871416
+F0289,Garrafa térmica Prime,Casa e Utilidades,"R$ 45,97","0,5kg",2026-05-01,909467638940
+F0290,Garrafa térmica Sol Nascente,Casa e Utilidades,"R$ 38,95",350 ml,2026-11-25,759314325210
+F0291,MOLHO DE TOMATE 340G VALE VERDE,Mercearia,2.16,"1,5 L",05/12/2026,23336861747
+F0292,BATATA KG LAVANDÊ,Hortifruti,3.89,1000g,10/04/2026,830799897277
+F0293,Atum em lata 170g Casa Fácil,Mercearia,4.56,1 kg,24/01/2027,658216283120
+F0294,MOLHO DE TOMATE 340G DOCE LAR,Mercearia,"R$ 2,73","1,5 L",2026-06-14,
+F0295,Sal 1kg Doce Lar,Mercearia,"R$ 1,98",1000g,2026-12-19,498985246365
+F0296,Tomate kg Nutrimax,Hortifruti,4.93,1000g,15/06/2026,970721489312
+F0297,notebook prime,Eletrônicos,"R$ 2142,10",2L,2026-02-06,386263814681
+F0298,"água mineral 1,5l tecnoplus",Bebidas,"R$ 1,69",1 kg,2026-11-15,906017669169
+F0299,papel higiênico 12 rolos doce lar,Higiene e Beleza,18.13,500G,02/02/2026,329129283501
+F0300,Jogo de panelas Lavandê,Casa e Utilidades,"R$ 198,74",350 ml,2026-04-08,785964432679
+F0301,  ARROZ 5KG ZENIT   ,Mercearia,19.38,2 l,2026-12-26,86424537006
+F0302,carne suína kg zenit,Açougue e Peixaria,15.67,2 l,13/04/2026,856052076073
+F0303,BONECA SOL NASCENTE,Brinquedos e Papelaria,"R$ 38,40",500 g,02/07/2026,727008907696
+F0304,  Molho de tomate 340g Casa Fácil   ,Mercearia,"R$ 3,49",350 ml,2026-12-16,461620454085
+F0305,  Laranja kg Lavandê   ,Hortifruti,"R$ 2,96","1,5 L",2026-08-03,04882842982
+F0306,PÃO DE FORMA 500G PRIME,Padaria,"R$ 6,75","0,5kg",18/02/2026,71158794541
+F0307,  carne bovina kg casa fácil   ,Açougue e Peixaria,"R$ 27,65",1000g,04/08/2026,
+F0308,  AREIA HIGIÊNICA 4KG TROPICAL   ,Pet,"R$ 23,50",1 kg,17/05/2026,558226723872
+F0309,Iogurte 170g Zenit,Laticínios e Frios,"R$ 2,07",1000g,2026-02-14,170459717519
+F0310,suco de caixa 1l vale verde,Bebidas,5.38,1000g,08/02/2026,944101408662
+F0311,  Pão de forma 500g Campo Bom   ,Padaria,"R$ 5,46","1,5 L",2026-12-27,56440285289
+F0312,ACHOCOLATADO 400G NUTRIMAX,Mercearia,"R$ 5,45",500G,21/11/2026,564732834543
+F0313,  Leite em pó 400g Nobre   ,Mercearia,"R$ 12,85",2L,2026-08-29,388396870107
+F0314,CAFÉ 500G CAMPO BOM,Mercearia,"R$ 16,36",2L,26/08/2026,373757666848
+F0315,  Geladeira frost free Nutrimax   ,,"R$ 2602,52",1 kg,03/12/2026,569273170423
+F0316,Arroz 5kg Vale Verde,Mercearia,"R$ 18,27",2 l,18/03/2026,283213413386
+F0317,Batata kg Lavandê,,"R$ 4,32",1 kg,2026-09-03,89167588749
+F0318,LEITE EM PÓ 400G NUTRIMAX,Mercearia,13.01,2L,Jun/2026,532865257745
+F0319,SMART TV 50 POLEGADAS CASA FÁCIL,Eletrônicos,"R$ 1340,86",2 l,27/07/2026,251899189374
+F0320,Banana kg Lavandê,Hortifruti,"R$ 3,57",2 l,2026-03-29,369997620767
+F0321,  Iogurte 170g Vale Verde   ,Laticínios e Frios,"R$ 2,27",500 g,22/05/2026,858669021088
+F0322,Frango inteiro kg Lavandê,Açougue e Peixaria,"R$ 7,48",2 l,2026-10-11,116425454294
+F0323,Carne bovina kg Prime,Açougue e Peixaria,,500G,22/01/2026,734399290352
+F0324,molho de tomate 340g doce lar,Mercearia,"R$ 2,79",500 g,05/09/2026,189487754560
+F0325,carne bovina kg tecnoplus,Açougue e Peixaria,22.04,1000g,06/01/2027,937218390027
+F0326,Atum em lata 170g Sol Nascente,Mercearia,6.40,"1,5 L",2026-05-02,643149245509
+F0327,  Esponja multiuso Lavandê   ,Limpeza,2.26,2 l,2026-06-14,61410390207
+F0328,CEBOLA KG NOBRE,Hortifruti,"R$ 2,81",2L,18/06/2026,656863935984
+F0329,Leite integral 1L Nutrimax,,"R$ 3,09",1 kg,2026-04-05,463068761495
+F0330,Amaciante 2L TecnoPlus,Limpeza,11.84,"1,5 L",2026-12-02,312727340274
+F0331,  QUEIJO MUSSARELA KG LAVANDÊ   ,Laticínios e Frios,"R$ 33,15",1 kg,2026-07-29,408561355265
+F0332,SAL 1KG PRIME,Mercearia,"R$ 1,77",500G,2026-12-14,921952540904
+F0333,CEBOLA KG NOBRE,Hortifruti,3.44,350 ml,2026-06-30,900916426849
+F0334,Sabão em pó 1kg Aurora,Limpeza,"R$ 10,83",1000g,2026-03-22,80190770109
+F0335,Suco de caixa 1L Vale Verde,Bebidas,"R$ 5,93",2 l,07/02/2027,171109530075
+F0336,  requeijão 200g sol nascente   ,Laticínios e Frios,7.23,1 kg,18/01/2027,164173542298
+F0337,Fralda descartável pacote Nobre,,"R$ 33,29",500 g,02/05/2026,
+F0338,Desodorante 150ml Prime,Higiene e Beleza,"R$ 9,63",2L,07/02/2026,55798016078
+F0339,MICRO-ONDAS BOA MESA,Eletrodomésticos,"R$ 424,58","0,5kg",2026-10-17,220750323150
+F0340,Cebola kg Nobre,Hortifruti,3.30,500 g,2027-02-14,808876230318
+F0341,Presunto kg Casa Fácil,,"R$ 20,80","1,5 L",18/12/2026,789154109187
+F0342,linguiça kg lavandê,Açougue e Peixaria,"R$ 15,42",2 l,Oct/2026,50332944540
+F0343,geladeira frost free tropical,Eletrodomésticos,"R$ 2277,01","0,5kg",20/01/2026,18701284954
+F0344,SAL 1KG AURORA,Mercearia,2.12,500 g,04/11/2026,
+F0345,MANTEIGA 200G TECNOPLUS,Laticínios e Frios,7.38,1000g,03/10/2026,338088050729
+F0346,Água sanitária 2L Sol Nascente,Limpeza,"R$ 4,70",2 l,05/01/2027,285184082799
+F0347,Tomate kg Boa Mesa,Hortifruti,"R$ 6,26",500 g,2027-02-10,69820623196
+F0348,suco de caixa 1l vale verde,Bebidas,"R$ 5,31",500G,22/04/2026,366639517100
+F0349,TÊNIS CAMPO BOM,Vestuário,,2L,2026-04-30,829032550187
+F0350,Jogo de panelas Sol Nascente,Casa e Utilidades,"R$ 182,32",350 ml,24/03/2026,725344417894
+F0351,Frango inteiro kg Vale Verde,Açougue e Peixaria,"R$ 7,67",350 ml,2026-07-31,391637333472
+F0352,Calça jeans Boa Mesa,Vestuário,82.47,500 g,2026-04-03,509649331750
+F0353,GARRAFA TÉRMICA SOL NASCENTE,Casa e Utilidades,,500 g,2026-01-05,702800423061
+F0354,Shampoo 350ml TecnoPlus,Higiene e Beleza,"R$ 10,97",1 kg,2026-02-08,870409729057
+F0355,CENOURA KG CAMPO BOM,Hortifruti,"R$ 3,37","0,5kg",Jul/2026,791817687448
+F0356,CARNE BOVINA KG TECNOPLUS,Açougue e Peixaria,19.99,500G,24/12/2026,668330813308
+F0357,ração para cães 10kg nutrimax,Pet,"R$ 79,42",500G,25/12/2026,983188613281
+F0358,  Smart TV 50 polegadas Sol Nascente   ,Eletrônicos,"R$ 1458,04",500G,22/01/2027,801393466747
+F0359,  boneca sol nascente   ,Brinquedos e Papelaria,47.13,1 kg,12/03/2026,279954619132
+F0360,  VINHO TINTO 750ML CAMPO BOM   ,Bebidas,"R$ 26,75","1,5 L",21/06/2026,42062097197
+F0361,Laranja kg Nutrimax,Hortifruti,"R$ 2,15",500G,2026-02-28,247652563748
+F0362,ARROZ 5KG ZENIT,Mercearia,"R$ 19,14",500G,12/10/2026,722600445617
+F0363,organizador plástico tecnoplus,Casa e Utilidades,"R$ 19,54",2L,21/12/2026,225351169126
+F0364,LEITE INTEGRAL 1L LAVANDÊ,,"R$ 3,67",2 l,14/07/2026,67482665048
+F0365,Organizador plástico Boa Mesa,Casa e Utilidades,"R$ 24,32",1000g,15/02/2027,191072498484
+F0366,FONE BLUETOOTH NUTRIMAX,Eletrônicos,"R$ 93,64",1000g,09/04/2026,578856108373
+F0367,ATUM EM LATA 170G DOCE LAR,Mercearia,5.48,"1,5 L",2026-08-26,685339453552
+F0368,feijão 1kg zenit,Mercearia,"R$ 5,77",350 ml,2027-01-15,744909597398
+F0369,Feijão 1kg Campo Bom,Mercearia,4.95,1 kg,Jan/2026,35121504038
+F0370,  camiseta tropical   ,Vestuário,"R$ 26,80",1 kg,15/09/2026,424192476384
+F0371,  Tomate kg Nutrimax   ,Hortifruti,"R$ 4,74",2L,2026-09-21,143799543302
+F0372,Esponja multiuso Lavandê,Limpeza,,1000g,2026-01-25,53972175327
+F0373,  Cebola kg TecnoPlus   ,Hortifruti,2.61,"1,5 L",09/08/2026,17793347983
+F0374,Arroz 5kg Zenit,Mercearia,"R$ 20,49","0,5kg",2026-12-14,388871750709
+F0375,Hambúrguer congelado 672g Nutrimax,Açougue e Peixaria,"R$ 14,63",1 kg,Feb/2027,12887613876
+F0376,SABÃO EM PÓ 1KG TROPICAL,Limpeza,"R$ 9,42","1,5 L",30/03/2026,623784028946
+F0377,Arroz 5kg Boa Mesa,Mercearia,17.17,500 g,Jul/2026,788282350715
+F0378,Pão francês kg Nobre,Padaria,,350 ml,2026-02-10,598158738444
+F0379,REQUEIJÃO 200G SOL NASCENTE,Laticínios e Frios,"R$ 6,16",1000g,2026-06-02,442851550903
+F0380,LEITE INTEGRAL 1L NUTRIMAX,,2.73,500 g,2026-08-02,45976705012
+F0381,Cerveja lata 350ml Casa Fácil,Bebidas,,1 kg,19/12/2026,907938766059
+F0382,AREIA HIGIÊNICA 4KG ZENIT,Pet,"R$ 21,50",1 kg,20/06/2026,627202119389
+F0383,Biscoito recheado 140g TecnoPlus,Mercearia,2.58,1 kg,Jan/2027,773836268324
+F0384,Manteiga 200g Campo Bom,Laticínios e Frios,9.42,500 g,21/06/2026,876023670587
+F0385,Meia (kit) Sol Nascente,Vestuário,19.51,1000g,Jun/2026,467141773726
+F0386,Pão francês kg Lavandê,Padaria,"R$ 9,95",500G,2026-06-07,756205675289
+F0387,caixa de som doce lar,Eletrônicos,"R$ 175,46",2 l,14/08/2026,08245388974
+F0388,Cenoura kg Tropical,,,500G,2026-11-13,227587950797
+F0389,Desodorante 150ml Tropical,Higiene e Beleza,,1 kg,28/06/2026,117520056156
+F0390,caderno doce lar,Brinquedos e Papelaria,"R$ 17,58",1000g,21/07/2026,971720423808
+F0391,Cereal matinal 300g Prime,Mercearia,"R$ 9,33",500G,2026-10-31,408210951700
+F0392,Pão francês kg Nobre,Padaria,"R$ 10,89",500 g,Jun/2026,475352010694
+F0393,Queijo mussarela kg Prime,Laticínios e Frios,"R$ 35,95",500G,01/10/2026,706306401255
+F0394,Requeijão 200g Nutrimax,Laticínios e Frios,"R$ 3,61",500 g,2026-09-17,33537778931
+F0395,Arroz 5kg Boa Mesa,Mercearia,"R$ 15,94",1000g,20/03/2026,600588745375
+F0396,Cafeteira elétrica Nobre,Eletrodomésticos,"R$ 154,78","1,5 L",30/12/2026,942482949020
+F0397,Café 500g Nobre,Mercearia,"R$ 12,74",1000g,19/04/2026,320119039343
+F0398,Caderno Zenit,Brinquedos e Papelaria,"R$ 12,21","0,5kg",2026-11-12,981772902599
+F0399,CAFÉ 500G TROPICAL,Mercearia,17.25,350 ml,31/10/2026,249144037201
+F0400,LENÇOL CASAL BOA MESA,Casa e Utilidades,"R$ 66,70",1 kg,01/02/2026,86695969898
