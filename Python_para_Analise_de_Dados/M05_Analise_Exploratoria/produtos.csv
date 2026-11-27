@@ -1,0 +1,284 @@
+id_produto,sku,nome_produto,departamento,categoria,marca,preco_custo,preco_venda,perecivel,unidade
+1,SKU00001,Arroz 5kg Vale Verde,Mercearia,Arroz,Vale Verde,15.36,24.53,Não,un
+2,SKU00002,Arroz 5kg Zenit,Mercearia,Arroz,Zenit,19.16,30.02,Não,un
+3,SKU00003,Arroz 5kg Boa Mesa,Mercearia,Arroz,Boa Mesa,16.37,24.21,Não,un
+4,SKU00004,Arroz 5kg Nobre,Mercearia,Arroz,Nobre,24.83,37.68,Não,un
+5,SKU00005,Feijão 1kg Zenit,Mercearia,Feijão,Zenit,6.81,9.66,Não,un
+6,SKU00006,Feijão 1kg Vale Verde,Mercearia,Feijão,Vale Verde,8.98,10.51,Não,un
+7,SKU00007,Feijão 1kg Campo Bom,Mercearia,Feijão,Campo Bom,7.59,8.86,Não,un
+8,SKU00008,Açúcar 1kg Lavandê,Mercearia,Açúcar,Lavandê,3.38,5.42,Não,un
+9,SKU00009,Açúcar 1kg Aurora,Mercearia,Açúcar,Aurora,4.81,6.41,Não,un
+10,SKU00010,Açúcar 1kg Zenit,Mercearia,Açúcar,Zenit,3.49,4.13,Não,un
+11,SKU00011,Açúcar 1kg TecnoPlus,Mercearia,Açúcar,TecnoPlus,5.38,6.75,Não,un
+12,SKU00012,Açúcar 1kg Sol Nascente,Mercearia,Açúcar,Sol Nascente,3.95,5.19,Não,un
+13,SKU00013,Óleo de soja 900ml Boa Mesa,Mercearia,Óleo de soja,Boa Mesa,4.94,6.87,Não,un
+14,SKU00014,Óleo de soja 900ml Vale Verde,Mercearia,Óleo de soja,Vale Verde,5.62,8.51,Não,un
+15,SKU00015,Café 500g Nobre,Mercearia,Café,Nobre,18.44,23.11,Não,un
+16,SKU00016,Café 500g Tropical,Mercearia,Café,Tropical,17.99,24.14,Não,un
+17,SKU00017,Café 500g Campo Bom,Mercearia,Café,Campo Bom,15.89,22.07,Não,un
+18,SKU00018,Macarrão 500g Zenit,Mercearia,Macarrão,Zenit,4.47,6.05,Não,un
+19,SKU00019,Macarrão 500g Nobre,Mercearia,Macarrão,Nobre,2.8,4.31,Não,un
+20,SKU00020,Macarrão 500g Casa Fácil,Mercearia,Macarrão,Casa Fácil,4.27,5.4,Não,un
+21,SKU00021,Molho de tomate 340g Vale Verde,Mercearia,Molho de tomate,Vale Verde,2.95,3.9,Não,un
+22,SKU00022,Molho de tomate 340g Doce Lar,Mercearia,Molho de tomate,Doce Lar,2.96,4.06,Não,un
+23,SKU00023,Molho de tomate 340g Aurora,Mercearia,Molho de tomate,Aurora,2.2,3.31,Não,un
+24,SKU00024,Molho de tomate 340g Casa Fácil,Mercearia,Molho de tomate,Casa Fácil,3.75,5.05,Não,un
+25,SKU00025,Molho de tomate 340g TecnoPlus,Mercearia,Molho de tomate,TecnoPlus,4.25,5.15,Não,un
+26,SKU00026,Farinha de trigo 1kg Vale Verde,Mercearia,Farinha de trigo,Vale Verde,4.21,6.54,Não,un
+27,SKU00027,Farinha de trigo 1kg Sol Nascente,Mercearia,Farinha de trigo,Sol Nascente,4.18,5.08,Não,un
+28,SKU00028,Leite em pó 400g Tropical,Mercearia,Leite em pó,Tropical,14.32,20.59,Não,un
+29,SKU00029,Leite em pó 400g Nutrimax,Mercearia,Leite em pó,Nutrimax,15.04,18.03,Não,un
+30,SKU00030,Leite em pó 400g Nobre,Mercearia,Leite em pó,Nobre,14.75,21.24,Não,un
+31,SKU00031,Leite em pó 400g Casa Fácil,Mercearia,Leite em pó,Casa Fácil,15.63,21.84,Não,un
+32,SKU00032,Biscoito recheado 140g Doce Lar,Mercearia,Biscoito recheado,Doce Lar,3.15,3.7,Não,un
+33,SKU00033,Biscoito recheado 140g TecnoPlus,Mercearia,Biscoito recheado,TecnoPlus,3.85,4.6,Não,un
+34,SKU00034,Biscoito recheado 140g Tropical,Mercearia,Biscoito recheado,Tropical,2.98,4.55,Não,un
+35,SKU00035,Biscoito recheado 140g Prime,Mercearia,Biscoito recheado,Prime,3.23,4.05,Não,un
+36,SKU00036,Sal 1kg Doce Lar,Mercearia,Sal,Doce Lar,2.11,2.65,Não,un
+37,SKU00037,Sal 1kg Sol Nascente,Mercearia,Sal,Sol Nascente,1.82,2.53,Não,un
+38,SKU00038,Sal 1kg Boa Mesa,Mercearia,Sal,Boa Mesa,1.9,2.44,Não,un
+39,SKU00039,Sal 1kg Aurora,Mercearia,Sal,Aurora,2.11,2.88,Não,un
+40,SKU00040,Sal 1kg Prime,Mercearia,Sal,Prime,2.13,2.87,Não,un
+41,SKU00041,Atum em lata 170g Doce Lar,Mercearia,Atum em lata,Doce Lar,7.04,9.89,Não,un
+42,SKU00042,Atum em lata 170g Sol Nascente,Mercearia,Atum em lata,Sol Nascente,6.17,9.6,Não,un
+43,SKU00043,Atum em lata 170g Zenit,Mercearia,Atum em lata,Zenit,6.78,10.1,Não,un
+44,SKU00044,Atum em lata 170g Casa Fácil,Mercearia,Atum em lata,Casa Fácil,4.84,7.54,Não,un
+45,SKU00045,Achocolatado 400g Aurora,Mercearia,Achocolatado,Aurora,6.08,8.98,Não,un
+46,SKU00046,Achocolatado 400g Casa Fácil,Mercearia,Achocolatado,Casa Fácil,6.55,10.45,Não,un
+47,SKU00047,Achocolatado 400g Nutrimax,Mercearia,Achocolatado,Nutrimax,7.19,9.8,Não,un
+48,SKU00048,Achocolatado 400g Boa Mesa,Mercearia,Achocolatado,Boa Mesa,5.39,7.44,Não,un
+49,SKU00049,Achocolatado 400g Nobre,Mercearia,Achocolatado,Nobre,5.92,8.71,Não,un
+50,SKU00050,Cereal matinal 300g Boa Mesa,Mercearia,Cereal matinal,Boa Mesa,10.35,14.6,Não,un
+51,SKU00051,Cereal matinal 300g TecnoPlus,Mercearia,Cereal matinal,TecnoPlus,9.64,13.55,Não,un
+52,SKU00052,Cereal matinal 300g Prime,Mercearia,Cereal matinal,Prime,10.82,13.81,Não,un
+53,SKU00053,Refrigerante 2L Nutrimax,Bebidas,Refrigerante,Nutrimax,7.85,10.26,Não,un
+54,SKU00054,Refrigerante 2L Aurora,Bebidas,Refrigerante,Aurora,5.64,8.28,Não,un
+55,SKU00055,Cerveja lata 350ml Doce Lar,Bebidas,Cerveja lata,Doce Lar,3.09,3.9,Não,un
+56,SKU00056,Cerveja lata 350ml Vale Verde,Bebidas,Cerveja lata,Vale Verde,2.68,3.36,Não,un
+57,SKU00057,Cerveja lata 350ml TecnoPlus,Bebidas,Cerveja lata,TecnoPlus,3.04,3.67,Não,un
+58,SKU00058,Cerveja lata 350ml Casa Fácil,Bebidas,Cerveja lata,Casa Fácil,4.08,5.19,Não,un
+59,SKU00059,Suco de caixa 1L Casa Fácil,Bebidas,Suco de caixa,Casa Fácil,5.68,8.88,Não,un
+60,SKU00060,Suco de caixa 1L Zenit,Bebidas,Suco de caixa,Zenit,5.54,8.91,Não,un
+61,SKU00061,Suco de caixa 1L Vale Verde,Bebidas,Suco de caixa,Vale Verde,6.44,8.39,Não,un
+62,SKU00062,"Água mineral 1,5L TecnoPlus",Bebidas,Água mineral,TecnoPlus,1.87,2.95,Não,un
+63,SKU00063,"Água mineral 1,5L Tropical",Bebidas,Água mineral,Tropical,3.28,3.94,Não,un
+64,SKU00064,"Água mineral 1,5L Casa Fácil",Bebidas,Água mineral,Casa Fácil,2.16,3.39,Não,un
+65,SKU00065,Vinho tinto 750ml Campo Bom,Bebidas,Vinho tinto,Campo Bom,25.6,39.09,Não,un
+66,SKU00066,Vinho tinto 750ml Vale Verde,Bebidas,Vinho tinto,Vale Verde,38.38,55.44,Não,un
+67,SKU00067,Energético 250ml Nobre,Bebidas,Energético,Nobre,8.29,11.22,Não,un
+68,SKU00068,Energético 250ml Casa Fácil,Bebidas,Energético,Casa Fácil,5.76,8.64,Não,un
+69,SKU00069,Energético 250ml Sol Nascente,Bebidas,Energético,Sol Nascente,7.36,10.94,Não,un
+70,SKU00070,Energético 250ml Aurora,Bebidas,Energético,Aurora,7.8,10.21,Não,un
+71,SKU00071,Cerveja long neck 355ml Nutrimax,Bebidas,Cerveja long neck,Nutrimax,4.88,6.98,Não,un
+72,SKU00072,Cerveja long neck 355ml TecnoPlus,Bebidas,Cerveja long neck,TecnoPlus,4.36,5.22,Não,un
+73,SKU00073,Cerveja long neck 355ml Campo Bom,Bebidas,Cerveja long neck,Campo Bom,4.86,7.21,Não,un
+74,SKU00074,Banana kg Lavandê,Hortifruti,Banana,Lavandê,3.63,5.56,Sim,kg
+75,SKU00075,Banana kg Doce Lar,Hortifruti,Banana,Doce Lar,4.85,6.18,Sim,kg
+76,SKU00076,Banana kg Vale Verde,Hortifruti,Banana,Vale Verde,3.44,4.81,Sim,kg
+77,SKU00077,Banana kg Prime,Hortifruti,Banana,Prime,4.79,6.13,Sim,kg
+78,SKU00078,Banana kg Nobre,Hortifruti,Banana,Nobre,4.52,5.44,Sim,kg
+79,SKU00079,Tomate kg Boa Mesa,Hortifruti,Tomate,Boa Mesa,6.82,10.1,Sim,kg
+80,SKU00080,Tomate kg Nutrimax,Hortifruti,Tomate,Nutrimax,5.41,8.16,Sim,kg
+81,SKU00081,Tomate kg Tropical,Hortifruti,Tomate,Tropical,5.44,8.53,Sim,kg
+82,SKU00082,Tomate kg Campo Bom,Hortifruti,Tomate,Campo Bom,6.61,10.61,Sim,kg
+83,SKU00083,Tomate kg TecnoPlus,Hortifruti,Tomate,TecnoPlus,7.05,8.59,Sim,kg
+84,SKU00084,Maçã kg Campo Bom,Hortifruti,Maçã,Campo Bom,8.76,10.92,Sim,kg
+85,SKU00085,Maçã kg Vale Verde,Hortifruti,Maçã,Vale Verde,9.69,11.84,Sim,kg
+86,SKU00086,Batata kg Lavandê,Hortifruti,Batata,Lavandê,3.84,5.95,Sim,kg
+87,SKU00087,Batata kg Boa Mesa,Hortifruti,Batata,Boa Mesa,4.43,5.34,Sim,kg
+88,SKU00088,Cebola kg Nobre,Hortifruti,Cebola,Nobre,3.42,4.8,Sim,kg
+89,SKU00089,Cebola kg TecnoPlus,Hortifruti,Cebola,TecnoPlus,3.1,4.29,Sim,kg
+90,SKU00090,Cebola kg Sol Nascente,Hortifruti,Cebola,Sol Nascente,4.45,6.19,Sim,kg
+91,SKU00091,Cebola kg Prime,Hortifruti,Cebola,Prime,4.61,5.36,Sim,kg
+92,SKU00092,Alface unidade Sol Nascente,Hortifruti,Alface,Sol Nascente,2.86,3.75,Sim,un
+93,SKU00093,Alface unidade Tropical,Hortifruti,Alface,Tropical,2.49,3.85,Sim,un
+94,SKU00094,Alface unidade Doce Lar,Hortifruti,Alface,Doce Lar,3.51,4.18,Sim,un
+95,SKU00095,Laranja kg Lavandê,Hortifruti,Laranja,Lavandê,4.51,5.28,Sim,kg
+96,SKU00096,Laranja kg Nutrimax,Hortifruti,Laranja,Nutrimax,3.23,3.82,Sim,kg
+97,SKU00097,Laranja kg Doce Lar,Hortifruti,Laranja,Doce Lar,3.99,4.81,Sim,kg
+98,SKU00098,Laranja kg Vale Verde,Hortifruti,Laranja,Vale Verde,3.05,3.57,Sim,kg
+99,SKU00099,Cenoura kg Campo Bom,Hortifruti,Cenoura,Campo Bom,3.55,5.49,Sim,kg
+100,SKU00100,Cenoura kg Tropical,Hortifruti,Cenoura,Tropical,4.57,5.99,Sim,kg
+101,SKU00101,Carne bovina kg TecnoPlus,Açougue e Peixaria,Carne bovina,TecnoPlus,25.95,32.32,Sim,kg
+102,SKU00102,Carne bovina kg Casa Fácil,Açougue e Peixaria,Carne bovina,Casa Fácil,27.76,41.72,Sim,kg
+103,SKU00103,Carne bovina kg Prime,Açougue e Peixaria,Carne bovina,Prime,27.95,37.66,Sim,kg
+104,SKU00104,Frango inteiro kg Vale Verde,Açougue e Peixaria,Frango inteiro,Vale Verde,10.3,12.52,Sim,kg
+105,SKU00105,Frango inteiro kg Zenit,Açougue e Peixaria,Frango inteiro,Zenit,11.21,13.58,Sim,kg
+106,SKU00106,Frango inteiro kg Lavandê,Açougue e Peixaria,Frango inteiro,Lavandê,9.12,13.54,Sim,kg
+107,SKU00107,Linguiça kg Zenit,Açougue e Peixaria,Linguiça,Zenit,17.47,24.24,Sim,kg
+108,SKU00108,Linguiça kg Aurora,Açougue e Peixaria,Linguiça,Aurora,18.22,21.33,Sim,kg
+109,SKU00109,Linguiça kg Sol Nascente,Açougue e Peixaria,Linguiça,Sol Nascente,18.3,23.42,Sim,kg
+110,SKU00110,Linguiça kg Lavandê,Açougue e Peixaria,Linguiça,Lavandê,20.8,26.27,Sim,kg
+111,SKU00111,Linguiça kg Prime,Açougue e Peixaria,Linguiça,Prime,20.46,26.5,Sim,kg
+112,SKU00112,Tilápia filé kg Nutrimax,Açougue e Peixaria,Tilápia filé,Nutrimax,16.49,24.97,Sim,kg
+113,SKU00113,Tilápia filé kg Doce Lar,Açougue e Peixaria,Tilápia filé,Doce Lar,27.94,35.69,Sim,kg
+114,SKU00114,Tilápia filé kg Nobre,Açougue e Peixaria,Tilápia filé,Nobre,16.13,24.47,Sim,kg
+115,SKU00115,Tilápia filé kg Prime,Açougue e Peixaria,Tilápia filé,Prime,24.54,34.19,Sim,kg
+116,SKU00116,Carne suína kg Zenit,Açougue e Peixaria,Carne suína,Zenit,19.13,28.04,Sim,kg
+117,SKU00117,Carne suína kg Doce Lar,Açougue e Peixaria,Carne suína,Doce Lar,16.11,22.13,Sim,kg
+118,SKU00118,Hambúrguer congelado 672g Nutrimax,Açougue e Peixaria,Hambúrguer congelado,Nutrimax,15.71,22.07,Sim,un
+119,SKU00119,Hambúrguer congelado 672g Campo Bom,Açougue e Peixaria,Hambúrguer congelado,Campo Bom,15.0,23.58,Sim,un
+120,SKU00120,Hambúrguer congelado 672g TecnoPlus,Açougue e Peixaria,Hambúrguer congelado,TecnoPlus,15.76,19.66,Sim,un
+121,SKU00121,Hambúrguer congelado 672g Aurora,Açougue e Peixaria,Hambúrguer congelado,Aurora,13.94,19.42,Sim,un
+122,SKU00122,Hambúrguer congelado 672g Sol Nascente,Açougue e Peixaria,Hambúrguer congelado,Sol Nascente,16.65,22.43,Sim,un
+123,SKU00123,Leite integral 1L Lavandê,Laticínios e Frios,Leite integral,Lavandê,5.29,6.32,Sim,un
+124,SKU00124,Leite integral 1L Nutrimax,Laticínios e Frios,Leite integral,Nutrimax,3.81,4.68,Sim,un
+125,SKU00125,Leite integral 1L Vale Verde,Laticínios e Frios,Leite integral,Vale Verde,5.35,6.47,Sim,un
+126,SKU00126,Queijo mussarela kg Aurora,Laticínios e Frios,Queijo mussarela,Aurora,27.9,34.88,Sim,kg
+127,SKU00127,Queijo mussarela kg Prime,Laticínios e Frios,Queijo mussarela,Prime,42.88,52.37,Sim,kg
+128,SKU00128,Queijo mussarela kg Campo Bom,Laticínios e Frios,Queijo mussarela,Campo Bom,34.97,43.94,Sim,kg
+129,SKU00129,Queijo mussarela kg Lavandê,Laticínios e Frios,Queijo mussarela,Lavandê,34.52,50.09,Sim,kg
+130,SKU00130,Iogurte 170g Zenit,Laticínios e Frios,Iogurte,Zenit,2.79,3.36,Sim,un
+131,SKU00131,Iogurte 170g Boa Mesa,Laticínios e Frios,Iogurte,Boa Mesa,2.9,3.4,Sim,un
+132,SKU00132,Iogurte 170g TecnoPlus,Laticínios e Frios,Iogurte,TecnoPlus,3.1,3.92,Sim,un
+133,SKU00133,Iogurte 170g Vale Verde,Laticínios e Frios,Iogurte,Vale Verde,2.37,3.57,Sim,un
+134,SKU00134,Presunto kg Vale Verde,Laticínios e Frios,Presunto,Vale Verde,20.57,32.39,Sim,kg
+135,SKU00135,Presunto kg Casa Fácil,Laticínios e Frios,Presunto,Casa Fácil,24.49,32.29,Sim,kg
+136,SKU00136,Presunto kg TecnoPlus,Laticínios e Frios,Presunto,TecnoPlus,32.69,45.79,Sim,kg
+137,SKU00137,Manteiga 200g Doce Lar,Laticínios e Frios,Manteiga,Doce Lar,10.56,12.6,Sim,un
+138,SKU00138,Manteiga 200g TecnoPlus,Laticínios e Frios,Manteiga,TecnoPlus,9.33,11.1,Sim,un
+139,SKU00139,Manteiga 200g Aurora,Laticínios e Frios,Manteiga,Aurora,13.31,15.66,Sim,un
+140,SKU00140,Manteiga 200g Zenit,Laticínios e Frios,Manteiga,Zenit,11.55,15.48,Sim,un
+141,SKU00141,Manteiga 200g Campo Bom,Laticínios e Frios,Manteiga,Campo Bom,10.55,14.1,Sim,un
+142,SKU00142,Requeijão 200g Nutrimax,Laticínios e Frios,Requeijão,Nutrimax,4.43,6.51,Sim,un
+143,SKU00143,Requeijão 200g Sol Nascente,Laticínios e Frios,Requeijão,Sol Nascente,8.9,10.49,Sim,un
+144,SKU00144,Pão francês kg Nutrimax,Padaria,Pão francês,Nutrimax,14.87,19.64,Sim,kg
+145,SKU00145,Pão francês kg Nobre,Padaria,Pão francês,Nobre,10.12,16.27,Sim,kg
+146,SKU00146,Pão francês kg Lavandê,Padaria,Pão francês,Lavandê,11.37,16.02,Sim,kg
+147,SKU00147,Bolo caseiro 400g Casa Fácil,Padaria,Bolo caseiro,Casa Fácil,13.06,17.16,Sim,un
+148,SKU00148,Bolo caseiro 400g Vale Verde,Padaria,Bolo caseiro,Vale Verde,12.47,15.37,Sim,un
+149,SKU00149,Bolo caseiro 400g Campo Bom,Padaria,Bolo caseiro,Campo Bom,12.86,17.73,Sim,un
+150,SKU00150,Bolo caseiro 400g TecnoPlus,Padaria,Bolo caseiro,TecnoPlus,13.36,15.88,Sim,un
+151,SKU00151,Pão de forma 500g Campo Bom,Padaria,Pão de forma,Campo Bom,7.1,9.82,Sim,un
+152,SKU00152,Pão de forma 500g Prime,Padaria,Pão de forma,Prime,7.97,9.7,Sim,un
+153,SKU00153,Detergente 500ml Tropical,Limpeza,Detergente,Tropical,2.84,3.6,Não,un
+154,SKU00154,Detergente 500ml Nobre,Limpeza,Detergente,Nobre,1.89,3.03,Não,un
+155,SKU00155,Sabão em pó 1kg Boa Mesa,Limpeza,Sabão em pó,Boa Mesa,9.98,13.41,Não,un
+156,SKU00156,Sabão em pó 1kg Casa Fácil,Limpeza,Sabão em pó,Casa Fácil,7.74,12.12,Não,un
+157,SKU00157,Sabão em pó 1kg Aurora,Limpeza,Sabão em pó,Aurora,10.02,16.07,Não,un
+158,SKU00158,Sabão em pó 1kg Lavandê,Limpeza,Sabão em pó,Lavandê,9.83,15.67,Não,un
+159,SKU00159,Sabão em pó 1kg Tropical,Limpeza,Sabão em pó,Tropical,10.46,12.94,Não,un
+160,SKU00160,Amaciante 2L Boa Mesa,Limpeza,Amaciante,Boa Mesa,9.89,11.95,Não,un
+161,SKU00161,Amaciante 2L TecnoPlus,Limpeza,Amaciante,TecnoPlus,13.71,16.2,Não,un
+162,SKU00162,Água sanitária 2L TecnoPlus,Limpeza,Água sanitária,TecnoPlus,6.32,7.97,Não,un
+163,SKU00163,Água sanitária 2L Sol Nascente,Limpeza,Água sanitária,Sol Nascente,5.09,6.82,Não,un
+164,SKU00164,Água sanitária 2L Lavandê,Limpeza,Água sanitária,Lavandê,5.05,6.53,Não,un
+165,SKU00165,Desinfetante 1L Boa Mesa,Limpeza,Desinfetante,Boa Mesa,4.96,7.2,Não,un
+166,SKU00166,Desinfetante 1L Vale Verde,Limpeza,Desinfetante,Vale Verde,7.03,8.2,Não,un
+167,SKU00167,Desinfetante 1L Doce Lar,Limpeza,Desinfetante,Doce Lar,5.39,6.62,Não,un
+168,SKU00168,Esponja multiuso Nutrimax,Limpeza,Esponja multiuso,Nutrimax,2.56,3.43,Não,un
+169,SKU00169,Esponja multiuso Lavandê,Limpeza,Esponja multiuso,Lavandê,2.44,3.77,Não,un
+170,SKU00170,Esponja multiuso Casa Fácil,Limpeza,Esponja multiuso,Casa Fácil,2.7,3.26,Não,un
+171,SKU00171,Shampoo 350ml Campo Bom,Higiene e Beleza,Shampoo,Campo Bom,10.26,12.7,Não,un
+172,SKU00172,Shampoo 350ml Tropical,Higiene e Beleza,Shampoo,Tropical,15.74,18.93,Não,un
+173,SKU00173,Shampoo 350ml Casa Fácil,Higiene e Beleza,Shampoo,Casa Fácil,15.21,18.22,Não,un
+174,SKU00174,Shampoo 350ml Prime,Higiene e Beleza,Shampoo,Prime,14.72,19.65,Não,un
+175,SKU00175,Shampoo 350ml TecnoPlus,Higiene e Beleza,Shampoo,TecnoPlus,14.62,17.22,Não,un
+176,SKU00176,Sabonete 90g Nutrimax,Higiene e Beleza,Sabonete,Nutrimax,2.36,2.8,Não,un
+177,SKU00177,Sabonete 90g Aurora,Higiene e Beleza,Sabonete,Aurora,2.31,3.02,Não,un
+178,SKU00178,Sabonete 90g Vale Verde,Higiene e Beleza,Sabonete,Vale Verde,1.83,2.67,Não,un
+179,SKU00179,Sabonete 90g Prime,Higiene e Beleza,Sabonete,Prime,2.21,2.77,Não,un
+180,SKU00180,Creme dental 90g Aurora,Higiene e Beleza,Creme dental,Aurora,4.77,6.34,Não,un
+181,SKU00181,Creme dental 90g Casa Fácil,Higiene e Beleza,Creme dental,Casa Fácil,3.88,4.79,Não,un
+182,SKU00182,Creme dental 90g Prime,Higiene e Beleza,Creme dental,Prime,5.36,6.27,Não,un
+183,SKU00183,Creme dental 90g Nobre,Higiene e Beleza,Creme dental,Nobre,3.01,4.06,Não,un
+184,SKU00184,Creme dental 90g Tropical,Higiene e Beleza,Creme dental,Tropical,3.08,4.17,Não,un
+185,SKU00185,Papel higiênico 12 rolos Aurora,Higiene e Beleza,Papel higiênico,Aurora,18.95,26.59,Não,un
+186,SKU00186,Papel higiênico 12 rolos Doce Lar,Higiene e Beleza,Papel higiênico,Doce Lar,18.49,27.22,Não,un
+187,SKU00187,Papel higiênico 12 rolos Nutrimax,Higiene e Beleza,Papel higiênico,Nutrimax,16.97,21.04,Não,un
+188,SKU00188,Desodorante 150ml Tropical,Higiene e Beleza,Desodorante,Tropical,8.76,13.18,Não,un
+189,SKU00189,Desodorante 150ml Prime,Higiene e Beleza,Desodorante,Prime,10.78,13.51,Não,un
+190,SKU00190,Fralda descartável pacote Boa Mesa,Higiene e Beleza,Fralda descartável,Boa Mesa,55.62,80.95,Não,un
+191,SKU00191,Fralda descartável pacote TecnoPlus,Higiene e Beleza,Fralda descartável,TecnoPlus,31.51,48.17,Não,un
+192,SKU00192,Fralda descartável pacote Zenit,Higiene e Beleza,Fralda descartável,Zenit,59.88,73.66,Não,un
+193,SKU00193,Fralda descartável pacote Nobre,Higiene e Beleza,Fralda descartável,Nobre,47.84,56.57,Não,un
+194,SKU00194,Fralda descartável pacote Lavandê,Higiene e Beleza,Fralda descartável,Lavandê,44.35,55.8,Não,un
+195,SKU00195,Jogo de panelas Boa Mesa,Casa e Utilidades,Jogo de panelas,Boa Mesa,197.86,281.15,Não,un
+196,SKU00196,Jogo de panelas Lavandê,Casa e Utilidades,Jogo de panelas,Lavandê,242.05,290.63,Não,un
+197,SKU00197,Jogo de panelas Sol Nascente,Casa e Utilidades,Jogo de panelas,Sol Nascente,207.22,244.29,Não,un
+198,SKU00198,Toalha de banho Zenit,Casa e Utilidades,Toalha de banho,Zenit,21.08,33.22,Não,un
+199,SKU00199,Toalha de banho Aurora,Casa e Utilidades,Toalha de banho,Aurora,31.52,50.7,Não,un
+200,SKU00200,Toalha de banho Nobre,Casa e Utilidades,Toalha de banho,Nobre,35.45,46.26,Não,un
+201,SKU00201,Lençol casal TecnoPlus,Casa e Utilidades,Lençol casal,TecnoPlus,85.42,116.1,Não,un
+202,SKU00202,Lençol casal Boa Mesa,Casa e Utilidades,Lençol casal,Boa Mesa,74.89,91.33,Não,un
+203,SKU00203,Lençol casal Nobre,Casa e Utilidades,Lençol casal,Nobre,56.5,73.99,Não,un
+204,SKU00204,Lençol casal Aurora,Casa e Utilidades,Lençol casal,Aurora,86.84,120.08,Não,un
+205,SKU00205,Lençol casal Vale Verde,Casa e Utilidades,Lençol casal,Vale Verde,61.67,86.94,Não,un
+206,SKU00206,Garrafa térmica Sol Nascente,Casa e Utilidades,Garrafa térmica,Sol Nascente,46.83,60.63,Não,un
+207,SKU00207,Garrafa térmica Prime,Casa e Utilidades,Garrafa térmica,Prime,44.49,68.73,Não,un
+208,SKU00208,Garrafa térmica Tropical,Casa e Utilidades,Garrafa térmica,Tropical,53.58,67.04,Não,un
+209,SKU00209,Garrafa térmica TecnoPlus,Casa e Utilidades,Garrafa térmica,TecnoPlus,42.08,52.2,Não,un
+210,SKU00210,Organizador plástico Doce Lar,Casa e Utilidades,Organizador plástico,Doce Lar,25.48,39.68,Não,un
+211,SKU00211,Organizador plástico Boa Mesa,Casa e Utilidades,Organizador plástico,Boa Mesa,29.11,39.15,Não,un
+212,SKU00212,Organizador plástico TecnoPlus,Casa e Utilidades,Organizador plástico,TecnoPlus,22.73,28.28,Não,un
+213,SKU00213,Organizador plástico Zenit,Casa e Utilidades,Organizador plástico,Zenit,23.57,32.23,Não,un
+214,SKU00214,Organizador plástico Campo Bom,Casa e Utilidades,Organizador plástico,Campo Bom,28.82,36.8,Não,un
+215,SKU00215,Liquidificador Sol Nascente,Eletrodomésticos,Liquidificador,Sol Nascente,120.46,166.65,Não,un
+216,SKU00216,Liquidificador Lavandê,Eletrodomésticos,Liquidificador,Lavandê,142.8,180.18,Não,un
+217,SKU00217,Liquidificador Nobre,Eletrodomésticos,Liquidificador,Nobre,144.34,198.24,Não,un
+218,SKU00218,Air fryer Vale Verde,Eletrodomésticos,Air fryer,Vale Verde,457.58,572.38,Não,un
+219,SKU00219,Air fryer Doce Lar,Eletrodomésticos,Air fryer,Doce Lar,477.87,557.01,Não,un
+220,SKU00220,Micro-ondas Boa Mesa,Eletrodomésticos,Micro-ondas,Boa Mesa,633.68,746.2,Não,un
+221,SKU00221,Micro-ondas Tropical,Eletrodomésticos,Micro-ondas,Tropical,471.5,665.37,Não,un
+222,SKU00222,Micro-ondas Casa Fácil,Eletrodomésticos,Micro-ondas,Casa Fácil,466.01,550.65,Não,un
+223,SKU00223,Ventilador Campo Bom,Eletrodomésticos,Ventilador,Campo Bom,187.81,218.91,Não,un
+224,SKU00224,Ventilador Nutrimax,Eletrodomésticos,Ventilador,Nutrimax,130.11,191.89,Não,un
+225,SKU00225,Ferro de passar Aurora,Eletrodomésticos,Ferro de passar,Aurora,65.86,100.16,Não,un
+226,SKU00226,Ferro de passar Tropical,Eletrodomésticos,Ferro de passar,Tropical,106.65,139.95,Não,un
+227,SKU00227,Ferro de passar Doce Lar,Eletrodomésticos,Ferro de passar,Doce Lar,95.98,135.57,Não,un
+228,SKU00228,Cafeteira elétrica Aurora,Eletrodomésticos,Cafeteira elétrica,Aurora,167.87,214.24,Não,un
+229,SKU00229,Cafeteira elétrica Zenit,Eletrodomésticos,Cafeteira elétrica,Zenit,112.28,159.82,Não,un
+230,SKU00230,Cafeteira elétrica Nobre,Eletrodomésticos,Cafeteira elétrica,Nobre,153.4,211.28,Não,un
+231,SKU00231,Geladeira frost free Boa Mesa,Eletrodomésticos,Geladeira frost free,Boa Mesa,2787.14,4161.77,Não,un
+232,SKU00232,Geladeira frost free Tropical,Eletrodomésticos,Geladeira frost free,Tropical,2824.2,3823.52,Não,un
+233,SKU00233,Geladeira frost free Nutrimax,Eletrodomésticos,Geladeira frost free,Nutrimax,2761.81,3850.09,Não,un
+234,SKU00234,Smart TV 50 polegadas Tropical,Eletrônicos,Smart TV,Tropical,1764.81,2828.84,Não,un
+235,SKU00235,Smart TV 50 polegadas Sol Nascente,Eletrônicos,Smart TV,Sol Nascente,1316.08,1960.81,Não,un
+236,SKU00236,Smart TV 50 polegadas Casa Fácil,Eletrônicos,Smart TV,Casa Fácil,1570.84,2386.3,Não,un
+237,SKU00237,Fone Bluetooth Aurora,Eletrônicos,Fone Bluetooth,Aurora,72.99,105.29,Não,un
+238,SKU00238,Fone Bluetooth Nutrimax,Eletrônicos,Fone Bluetooth,Nutrimax,95.11,132.02,Não,un
+239,SKU00239,Fone Bluetooth TecnoPlus,Eletrônicos,Fone Bluetooth,TecnoPlus,81.43,101.86,Não,un
+240,SKU00240,Smartphone Nutrimax,Eletrônicos,Smartphone,Nutrimax,1151.82,1579.98,Não,un
+241,SKU00241,Smartphone TecnoPlus,Eletrônicos,Smartphone,TecnoPlus,675.05,1068.87,Não,un
+242,SKU00242,Smartphone Zenit,Eletrônicos,Smartphone,Zenit,1382.2,1741.68,Não,un
+243,SKU00243,Notebook Prime,Eletrônicos,Notebook,Prime,2250.19,3220.3,Não,un
+244,SKU00244,Notebook Aurora,Eletrônicos,Notebook,Aurora,3225.03,3950.5,Não,un
+245,SKU00245,Notebook Sol Nascente,Eletrônicos,Notebook,Sol Nascente,1950.73,2593.89,Não,un
+246,SKU00246,Caixa de som Doce Lar,Eletrônicos,Caixa de som,Doce Lar,225.32,289.61,Não,un
+247,SKU00247,Caixa de som Casa Fácil,Eletrônicos,Caixa de som,Casa Fácil,301.21,389.12,Não,un
+248,SKU00248,Caixa de som Nobre,Eletrônicos,Caixa de som,Nobre,215.7,332.37,Não,un
+249,SKU00249,Quebra-cabeça Nutrimax,Brinquedos e Papelaria,Quebra-cabeça,Nutrimax,36.99,43.74,Não,un
+250,SKU00250,Quebra-cabeça Zenit,Brinquedos e Papelaria,Quebra-cabeça,Zenit,51.08,66.05,Não,un
+251,SKU00251,Boneca Nutrimax,Brinquedos e Papelaria,Boneca,Nutrimax,47.1,61.45,Não,un
+252,SKU00252,Boneca Zenit,Brinquedos e Papelaria,Boneca,Zenit,59.1,87.47,Não,un
+253,SKU00253,Boneca Sol Nascente,Brinquedos e Papelaria,Boneca,Sol Nascente,47.97,65.95,Não,un
+254,SKU00254,Boneca TecnoPlus,Brinquedos e Papelaria,Boneca,TecnoPlus,55.92,86.94,Não,un
+255,SKU00255,Caderno Campo Bom,Brinquedos e Papelaria,Caderno,Campo Bom,17.5,26.62,Não,un
+256,SKU00256,Caderno Prime,Brinquedos e Papelaria,Caderno,Prime,15.6,25.07,Não,un
+257,SKU00257,Caderno Doce Lar,Brinquedos e Papelaria,Caderno,Doce Lar,16.57,23.91,Não,un
+258,SKU00258,Caderno Zenit,Brinquedos e Papelaria,Caderno,Zenit,16.76,20.16,Não,un
+259,SKU00259,Mochila escolar Aurora,Brinquedos e Papelaria,Mochila escolar,Aurora,85.12,136.68,Não,un
+260,SKU00260,Mochila escolar Prime,Brinquedos e Papelaria,Mochila escolar,Prime,120.07,141.64,Não,un
+261,SKU00261,Kit de canetas Campo Bom,Brinquedos e Papelaria,Kit de canetas,Campo Bom,11.27,16.83,Não,un
+262,SKU00262,Kit de canetas Lavandê,Brinquedos e Papelaria,Kit de canetas,Lavandê,12.98,20.7,Não,un
+263,SKU00263,Kit de canetas Sol Nascente,Brinquedos e Papelaria,Kit de canetas,Sol Nascente,19.08,24.2,Não,un
+264,SKU00264,Kit de canetas Casa Fácil,Brinquedos e Papelaria,Kit de canetas,Casa Fácil,13.05,17.06,Não,un
+265,SKU00265,Ração para cães 10kg Vale Verde,Pet,Ração para cães,Vale Verde,105.3,161.76,Não,un
+266,SKU00266,Ração para cães 10kg Nutrimax,Pet,Ração para cães,Nutrimax,89.14,114.58,Não,un
+267,SKU00267,Ração para cães 10kg Tropical,Pet,Ração para cães,Tropical,104.87,124.38,Não,un
+268,SKU00268,Ração para gatos 3kg Doce Lar,Pet,Ração para gatos,Doce Lar,65.84,79.15,Não,un
+269,SKU00269,Ração para gatos 3kg Campo Bom,Pet,Ração para gatos,Campo Bom,51.72,68.51,Não,un
+270,SKU00270,Areia higiênica 4kg Tropical,Pet,Areia higiênica,Tropical,24.56,32.28,Não,un
+271,SKU00271,Areia higiênica 4kg Campo Bom,Pet,Areia higiênica,Campo Bom,17.2,24.4,Não,un
+272,SKU00272,Areia higiênica 4kg Zenit,Pet,Areia higiênica,Zenit,22.89,29.14,Não,un
+273,SKU00273,Areia higiênica 4kg Vale Verde,Pet,Areia higiênica,Vale Verde,16.02,22.03,Não,un
+274,SKU00274,Areia higiênica 4kg TecnoPlus,Pet,Areia higiênica,TecnoPlus,25.82,31.48,Não,un
+275,SKU00275,Camiseta Tropical,Vestuário,Camiseta,Tropical,38.66,47.11,Não,un
+276,SKU00276,Camiseta Nobre,Vestuário,Camiseta,Nobre,25.37,39.82,Não,un
+277,SKU00277,Calça jeans Campo Bom,Vestuário,Calça jeans,Campo Bom,86.21,104.9,Não,un
+278,SKU00278,Calça jeans Boa Mesa,Vestuário,Calça jeans,Boa Mesa,95.94,117.57,Não,un
+279,SKU00279,Tênis Lavandê,Vestuário,Tênis,Lavandê,118.34,177.1,Não,un
+280,SKU00280,Tênis Casa Fácil,Vestuário,Tênis,Casa Fácil,165.45,193.7,Não,un
+281,SKU00281,Tênis Campo Bom,Vestuário,Tênis,Campo Bom,171.7,228.41,Não,un
+282,SKU00282,Meia (kit) Sol Nascente,Vestuário,Meia,Sol Nascente,19.82,28.27,Não,un
+283,SKU00283,Meia (kit) Vale Verde,Vestuário,Meia,Vale Verde,15.87,24.08,Não,un
