@@ -1,0 +1,21 @@
+id_cupom,data,cidade,cliente,produto,departamento,quantidade,preco_unitario
+59175,2025-03-01,Curitiba,Aline Ribeiro Carvalho,Manteiga 200g Aurora,Laticínios e Frios,3,17.4
+59175,2025-03-01,Curitiba,Aline Ribeiro Carvalho,Leite integral 1L Vale Verde,Laticínios e Frios,1,7.12
+59176,2025-03-01,São Paulo,Gustavo Carvalho Nascimento,Presunto kg Vale Verde,Laticínios e Frios,3,36.0
+59178,2025-03-01,Brasília,Priscila Vieira Martins,Atum em lata 170g Sol Nascente,Mercearia,4,11.05
+59178,2025-03-01,Brasília,Priscila Vieira Martins,Feijão 1kg Zenit,Mercearia,1,11.16
+59178,2025-03-01,Brasília,Priscila Vieira Martins,Suco de caixa 1L Vale Verde,Bebidas,2,9.47
+59179,2025-03-01,Salvador,Paulo Costa Silva,Atum em lata 170g Casa Fácil,Mercearia,3,7.86
+59179,2025-03-01,Salvador,Paulo Costa Silva,Shampoo 350ml Prime,Higiene e Beleza,12,21.16
+59179,2025-03-01,Salvador,Paulo Costa Silva,Sal 1kg Aurora,Mercearia,2,3.19
+59179,2025-03-01,Salvador,Paulo Costa Silva,Desodorante 150ml Prime,Higiene e Beleza,2,14.41
+59179,2025-03-01,Salvador,Paulo Costa Silva,Leite em pó 400g Nutrimax,Mercearia,12,18.84
+59179,2025-03-01,Salvador,Paulo Costa Silva,Suco de caixa 1L Vale Verde,Bebidas,24,8.96
+59180,2025-03-01,Goiânia,Larissa Machado Marques,Suco de caixa 1L Vale Verde,Bebidas,1,9.75
+59180,2025-03-01,Goiânia,Larissa Machado Marques,Manteiga 200g TecnoPlus,Laticínios e Frios,4,12.39
+59181,2025-03-01,Salvador,Gabriel Soares Lopes,Sabão em pó 1kg Casa Fácil,Limpeza,1,13.3
+59183,2025-03-01,Goiânia,Renata Andrade Pereira,Suco de caixa 1L Vale Verde,Bebidas,1,9.55
+59183,2025-03-01,Goiânia,Renata Andrade Pereira,Achocolatado 400g Boa Mesa,Mercearia,4,8.56
+59184,2025-03-01,Santos,Juliana Almeida Almeida,Achocolatado 400g Nobre,Mercearia,2,9.6
+59184,2025-03-01,Santos,Juliana Almeida Almeida,Cerveja long neck 355ml Campo Bom,Bebidas,2,8.14
+59184,2025-03-01,Santos,Juliana Almeida Almeida,Sal 1kg Aurora,Mercearia,1,3.27
