@@ -1,0 +1,28 @@
+{
+  "id_pedido": 202500030001,
+  "data_hora": "2025-03-05T11:18:00",
+  "cliente": {
+    "id": 2572,
+    "nome": "Vanessa Rocha Costa",
+    "cidade": "Belo Horizonte"
+  },
+  "restaurante": {
+    "id": 7,
+    "nome": "Forno Bom Gosto 7",
+    "culinaria": "Árabe"
+  },
+  "itens": [
+    {
+      "produto": "Shawarma",
+      "qtd": 2,
+      "preco": 27.0
+    }
+  ],
+  "entrega": {
+    "entregador": 29,
+    "tempo_min": 33,
+    "taxa": 8.9,
+    "status": "entregue"
+  },
+  "avaliacao": null
+}

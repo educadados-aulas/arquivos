@@ -1,0 +1,204 @@
+id_vendedor,nome_vendedor,id_loja,secao,data_admissao,comissao_pct,meta_mensal
+1,João Dias Cardoso,1,Casa e Utilidades,2015-06-25,0.015,60000
+2,Natália Costa Soares,1,Eletrodomésticos,2013-03-28,0.025,120000
+3,Elisa Nunes Andrade,2,Casa e Utilidades,2012-12-09,0.025,100000
+4,Fernanda Rocha Almeida,2,Eletrodomésticos,2024-11-05,0.015,80000
+5,Felipe Santos Marques,2,Casa e Utilidades,2016-09-06,0.02,80000
+6,Renata Mendes Mendes,2,Eletrodomésticos,2018-12-30,0.015,120000
+7,Daniel Freitas Ramos,2,Casa e Utilidades,2020-03-04,0.025,40000
+8,Pedro Andrade Ramos,2,Vestuário,2021-08-20,0.01,100000
+9,Renato Lopes Gomes,3,Vestuário,2019-05-05,0.02,40000
+10,Gabriela Alves Moreira,3,Vestuário,2016-08-10,0.025,60000
+11,Pedro Andrade Lopes,4,Casa e Utilidades,2022-07-11,0.01,40000
+12,João Dias Ramos,4,Casa e Utilidades,2014-02-21,0.025,120000
+13,Elisa Soares Fernandes,4,Casa e Utilidades,2012-09-26,0.015,120000
+14,Aline Ramos Gomes,4,Vestuário,2022-12-11,0.01,100000
+15,Tatiana Rocha Moreira,4,Eletrodomésticos,2021-07-19,0.015,40000
+16,Fábio Oliveira Carvalho,4,Casa e Utilidades,2018-11-25,0.015,60000
+17,Ana Ramos Fernandes,5,Casa e Utilidades,2018-04-14,0.025,60000
+18,Larissa Almeida Machado,6,Eletrônicos,2012-07-24,0.015,120000
+19,Henrique Soares Martins,7,Eletrodomésticos,2012-02-16,0.025,80000
+20,Camila Souza Moreira,7,Eletrônicos,2015-09-08,0.015,80000
+21,Elisa Lopes Ramos,7,Casa e Utilidades,2020-09-27,0.025,120000
+22,Amanda Pereira Costa,7,Casa e Utilidades,2022-12-28,0.015,40000
+23,Juliana Freitas Lopes,7,Vestuário,2013-09-10,0.015,100000
+24,Juliana Soares Santos,7,Eletrodomésticos,2023-01-21,0.01,120000
+25,Renato Rocha Vieira,8,Vestuário,2022-01-18,0.025,100000
+26,Henrique Martins Lima,8,Casa e Utilidades,2014-07-14,0.01,100000
+27,André Ramos Vieira,8,Casa e Utilidades,2017-12-18,0.015,60000
+28,Eduardo Alves Nascimento,8,Casa e Utilidades,2012-08-22,0.025,60000
+29,Gabriela Cardoso Gomes,8,Eletrodomésticos,2017-03-01,0.01,60000
+30,Patrícia Rocha Pereira,8,Vestuário,2022-01-31,0.02,40000
+31,Daniel Mendes Moreira,9,Vestuário,2019-03-09,0.02,80000
+32,Luciana Lima Ferreira,9,Casa e Utilidades,2016-10-26,0.01,60000
+33,Pedro Dias Rocha,9,Eletrodomésticos,2022-03-26,0.01,100000
+34,Diego Nascimento Gomes,10,Vestuário,2014-09-05,0.02,80000
+35,Sandra Costa Machado,10,Eletrodomésticos,2021-01-02,0.01,40000
+36,Leonardo Ribeiro Nunes,10,Eletrodomésticos,2019-04-12,0.025,120000
+37,Camila Alves Rocha,10,Casa e Utilidades,2013-01-25,0.015,80000
+38,Ana Machado Machado,10,Eletrônicos,2013-08-17,0.025,40000
+39,Thiago Mendes Almeida,10,Eletrônicos,2022-12-09,0.01,100000
+40,Fernanda Gomes Ribeiro,11,Eletrodomésticos,2017-11-26,0.01,80000
+41,Juliana Nascimento Moreira,11,Vestuário,2014-11-07,0.02,40000
+42,Bruno Nascimento Cardoso,12,Eletrônicos,2013-11-19,0.02,40000
+43,Felipe Alves Moreira,12,Eletrodomésticos,2024-10-20,0.02,80000
+44,Ana Mendes Rodrigues,13,Vestuário,2017-03-19,0.01,40000
+45,Luciana Dias Cardoso,13,Vestuário,2019-07-09,0.015,80000
+46,Paulo Soares Lopes,13,Vestuário,2020-02-20,0.025,100000
+47,Mateus Carvalho Gomes,14,Casa e Utilidades,2012-11-22,0.015,120000
+48,Vanessa Oliveira Dias,15,Vestuário,2017-12-09,0.02,60000
+49,Priscila Pereira Nunes,16,Eletrodomésticos,2018-04-17,0.02,80000
+50,Vinícius Ramos Martins,16,Eletrodomésticos,2014-11-24,0.015,60000
+51,Vinícius Ribeiro Alves,17,Eletrônicos,2018-05-18,0.02,40000
+52,Thiago Nunes Freitas,17,Eletrônicos,2020-10-06,0.015,40000
+53,Vinícius Lopes Rodrigues,17,Eletrônicos,2022-04-13,0.01,40000
+54,Vanessa Mendes Fernandes,17,Eletrônicos,2012-03-19,0.01,60000
+55,Juliana Souza Oliveira,17,Vestuário,2024-03-05,0.015,80000
+56,Débora Ramos Freitas,17,Eletrodomésticos,2012-12-23,0.015,40000
+57,Aline Silva Barbosa,18,Eletrodomésticos,2023-09-28,0.015,120000
+58,Tatiana Teixeira Alves,19,Vestuário,2021-02-08,0.01,80000
+59,Beatriz Vieira Pereira,19,Vestuário,2016-07-09,0.02,40000
+60,Larissa Fernandes Martins,19,Eletrônicos,2016-12-06,0.01,80000
+61,Gustavo Nunes Almeida,19,Vestuário,2022-04-20,0.01,60000
+62,Carla Vieira Ribeiro,19,Casa e Utilidades,2023-11-15,0.025,100000
+63,Bruna Silva Andrade,19,Vestuário,2017-07-07,0.015,60000
+64,João Nascimento Mendes,20,Vestuário,2016-03-13,0.015,80000
+65,Bruno Machado Ferreira,20,Vestuário,2018-10-22,0.02,100000
+66,Eduardo Lopes Souza,20,Eletrodomésticos,2017-01-10,0.025,40000
+67,João Ribeiro Souza,20,Eletrodomésticos,2013-09-18,0.01,100000
+68,Bruno Lopes Teixeira,20,Eletrônicos,2017-08-29,0.01,60000
+69,Fernanda Ribeiro Andrade,20,Eletrodomésticos,2020-12-12,0.025,100000
+70,Diego Cardoso Carvalho,21,Vestuário,2019-01-02,0.01,40000
+71,Leonardo Lima Nunes,21,Vestuário,2021-07-07,0.01,120000
+72,Diego Teixeira Carvalho,21,Casa e Utilidades,2015-06-22,0.02,60000
+73,Juliana Andrade Barbosa,21,Eletrônicos,2020-01-29,0.015,40000
+74,Tatiana Ramos Carvalho,21,Eletrônicos,2017-08-30,0.015,100000
+75,Leonardo Dias Alves,21,Eletrônicos,2020-02-14,0.025,60000
+76,Ana Andrade Gomes,22,Vestuário,2024-01-27,0.01,100000
+77,Ana Pereira Barbosa,22,Vestuário,2012-03-26,0.01,120000
+78,Ricardo Nunes Lopes,23,Eletrodomésticos,2020-08-09,0.01,40000
+79,Henrique Barbosa Carvalho,23,Vestuário,2017-12-18,0.02,60000
+80,Bruna Cardoso Freitas,24,Vestuário,2019-10-05,0.015,100000
+81,Vanessa Machado Ribeiro,24,Vestuário,2019-05-09,0.015,60000
+82,João Ribeiro Oliveira,24,Vestuário,2017-11-06,0.015,60000
+83,Juliana Rocha Carvalho,24,Casa e Utilidades,2018-05-28,0.015,80000
+84,Carlos Freitas Marques,24,Casa e Utilidades,2015-04-21,0.02,60000
+85,Renata Oliveira Oliveira,24,Vestuário,2017-05-02,0.02,120000
+86,Mariana Martins Santos,25,Eletrônicos,2014-10-06,0.01,100000
+87,Rafael Pereira Carvalho,25,Casa e Utilidades,2015-03-27,0.02,80000
+88,Renato Fernandes Almeida,25,Eletrônicos,2021-11-15,0.015,100000
+89,Renata Soares Marques,25,Casa e Utilidades,2024-12-02,0.02,100000
+90,Ricardo Vieira Rodrigues,25,Eletrônicos,2018-12-30,0.02,80000
+91,Carlos Fernandes Fernandes,25,Eletrônicos,2012-02-02,0.015,40000
+92,Carla Nascimento Moreira,26,Eletrodomésticos,2021-04-10,0.025,40000
+93,Renato Barbosa Ribeiro,26,Eletrodomésticos,2012-10-08,0.025,100000
+94,Amanda Gomes Costa,27,Eletrônicos,2018-10-28,0.015,100000
+95,Renata Freitas Vieira,27,Eletrônicos,2017-03-17,0.01,60000
+96,Beatriz Nascimento Carvalho,28,Vestuário,2016-06-24,0.015,80000
+97,Letícia Lopes Freitas,28,Eletrônicos,2022-08-07,0.01,80000
+98,Pedro Costa Cardoso,29,Eletrônicos,2014-03-07,0.025,60000
+99,Débora Costa Nascimento,29,Casa e Utilidades,2015-04-20,0.025,80000
+100,Marcelo Santos Ramos,30,Casa e Utilidades,2017-06-22,0.025,60000
+101,Renato Gomes Ramos,31,Eletrodomésticos,2021-03-22,0.015,60000
+102,Diego Nunes Carvalho,32,Eletrodomésticos,2016-01-17,0.015,40000
+103,Larissa Vieira Souza,32,Casa e Utilidades,2015-08-31,0.015,40000
+104,Henrique Fernandes Freitas,32,Eletrodomésticos,2024-07-02,0.01,120000
+105,Vanessa Fernandes Mendes,32,Eletrônicos,2021-10-28,0.025,60000
+106,Larissa Ribeiro Santos,32,Eletrônicos,2018-12-01,0.02,120000
+107,Fernanda Andrade Vieira,32,Eletrônicos,2019-03-23,0.025,120000
+108,Sandra Fernandes Ramos,33,Vestuário,2021-11-24,0.015,100000
+109,Renata Ramos Rodrigues,34,Casa e Utilidades,2014-09-11,0.015,40000
+110,Ricardo Mendes Barbosa,34,Eletrodomésticos,2016-07-13,0.025,40000
+111,Marcelo Teixeira Gomes,34,Vestuário,2022-04-26,0.025,60000
+112,Vinícius Mendes Mendes,35,Vestuário,2014-01-06,0.015,100000
+113,Eduardo Ramos Lima,35,Eletrônicos,2014-04-11,0.01,120000
+114,Larissa Vieira Rocha,36,Casa e Utilidades,2024-05-24,0.025,100000
+115,Renato Cardoso Carvalho,36,Vestuário,2014-03-18,0.02,120000
+116,Rodrigo Pereira Lima,37,Vestuário,2016-08-28,0.015,120000
+117,Vinícius Carvalho Silva,37,Vestuário,2019-01-17,0.02,120000
+118,Gabriel Martins Barbosa,38,Vestuário,2018-08-01,0.015,60000
+119,João Silva Machado,39,Vestuário,2015-02-10,0.02,80000
+120,Gabriela Marques Ferreira,39,Eletrodomésticos,2020-04-26,0.015,40000
+121,João Rodrigues Moreira,39,Eletrodomésticos,2024-10-03,0.025,80000
+122,Beatriz Ribeiro Ramos,39,Eletrodomésticos,2020-11-22,0.015,100000
+123,Priscila Ramos Almeida,39,Vestuário,2013-09-11,0.01,60000
+124,Paulo Ferreira Pereira,39,Vestuário,2021-04-18,0.015,120000
+125,João Nunes Teixeira,40,Eletrônicos,2022-09-12,0.025,40000
+126,Aline Lopes Silva,40,Eletrodomésticos,2015-01-30,0.015,100000
+127,João Andrade Costa,41,Eletrônicos,2017-12-08,0.025,120000
+128,Marcelo Teixeira Freitas,41,Vestuário,2023-10-16,0.015,60000
+129,Ana Costa Cardoso,41,Vestuário,2012-09-13,0.015,100000
+130,Paulo Santos Mendes,42,Casa e Utilidades,2016-08-29,0.01,60000
+131,Lucas Freitas Soares,42,Vestuário,2014-11-15,0.025,80000
+132,Ricardo Almeida Cardoso,42,Eletrônicos,2017-07-29,0.01,100000
+133,Débora Cardoso Silva,42,Casa e Utilidades,2018-01-04,0.015,80000
+134,Gabriel Almeida Costa,42,Eletrônicos,2024-09-23,0.025,100000
+135,Letícia Nascimento Machado,42,Casa e Utilidades,2013-07-02,0.01,40000
+136,Natália Barbosa Barbosa,43,Casa e Utilidades,2012-01-24,0.01,120000
+137,Sandra Rodrigues Gomes,43,Casa e Utilidades,2015-11-05,0.025,60000
+138,Ana Barbosa Martins,44,Casa e Utilidades,2024-10-03,0.025,80000
+139,Rodrigo Cardoso Nascimento,44,Casa e Utilidades,2018-10-19,0.02,80000
+140,Gabriela Souza Teixeira,45,Casa e Utilidades,2022-01-10,0.01,60000
+141,Carla Carvalho Nascimento,45,Eletrônicos,2017-12-14,0.025,40000
+142,Fábio Ferreira Andrade,45,Eletrodomésticos,2015-02-04,0.025,100000
+143,Patrícia Rodrigues Silva,46,Eletrônicos,2013-12-26,0.02,80000
+144,Diego Oliveira Gomes,46,Vestuário,2014-11-03,0.015,100000
+145,Juliana Teixeira Ramos,46,Vestuário,2013-08-15,0.02,40000
+146,Gabriel Marques Marques,46,Eletrodomésticos,2013-05-11,0.01,60000
+147,Lucas Rocha Andrade,46,Vestuário,2017-01-20,0.015,80000
+148,Beatriz Rocha Marques,46,Vestuário,2024-06-13,0.025,120000
+149,Mariana Andrade Ramos,47,Eletrodomésticos,2016-08-28,0.01,120000
+150,Fábio Alves Rodrigues,47,Eletrodomésticos,2020-03-26,0.01,60000
+151,Henrique Alves Rocha,48,Eletrônicos,2024-08-07,0.01,40000
+152,Eduardo Ribeiro Marques,49,Casa e Utilidades,2014-09-26,0.02,40000
+153,Thiago Lima Vieira,49,Vestuário,2012-04-17,0.015,40000
+154,Gabriel Oliveira Lopes,50,Eletrodomésticos,2024-11-26,0.02,60000
+155,Juliana Almeida Marques,50,Casa e Utilidades,2024-03-31,0.015,60000
+156,Diego Oliveira Dias,50,Casa e Utilidades,2015-03-19,0.02,80000
+157,Vinícius Barbosa Silva,50,Casa e Utilidades,2019-06-28,0.02,60000
+158,Camila Oliveira Teixeira,50,Eletrônicos,2013-02-16,0.015,100000
+159,Renato Andrade Alves,50,Vestuário,2018-01-09,0.025,60000
+160,Sandra Carvalho Barbosa,51,Eletrônicos,2021-09-21,0.015,60000
+161,Renato Santos Nunes,51,Eletrodomésticos,2018-10-15,0.02,100000
+162,Aline Pereira Nascimento,52,Vestuário,2016-09-27,0.02,60000
+163,Elisa Almeida Machado,52,Vestuário,2016-06-24,0.025,40000
+164,Natália Oliveira Teixeira,52,Casa e Utilidades,2024-12-23,0.01,80000
+165,Pedro Oliveira Martins,52,Eletrônicos,2016-10-31,0.015,100000
+166,Paulo Fernandes Carvalho,52,Eletrônicos,2023-04-12,0.02,60000
+167,Elisa Silva Teixeira,52,Vestuário,2013-11-26,0.025,60000
+168,Carla Martins Freitas,53,Casa e Utilidades,2023-01-17,0.02,40000
+169,Sandra Machado Gomes,53,Casa e Utilidades,2013-09-17,0.025,120000
+170,Fábio Soares Fernandes,54,Vestuário,2022-12-01,0.01,80000
+171,Paulo Machado Fernandes,54,Vestuário,2024-11-28,0.01,80000
+172,Mateus Nascimento Alves,54,Eletrônicos,2019-11-09,0.025,40000
+173,Gustavo Costa Almeida,54,Casa e Utilidades,2023-12-12,0.025,120000
+174,André Dias Barbosa,54,Eletrodomésticos,2018-03-11,0.025,60000
+175,Daniel Almeida Barbosa,54,Casa e Utilidades,2021-12-12,0.01,40000
+176,Vinícius Ferreira Dias,55,Casa e Utilidades,2018-08-23,0.02,120000
+177,Tatiana Pereira Soares,55,Casa e Utilidades,2023-02-18,0.01,40000
+178,Diego Machado Teixeira,55,Eletrônicos,2023-11-13,0.01,120000
+179,Vanessa Andrade Nascimento,55,Eletrodomésticos,2013-08-26,0.01,40000
+180,Tatiana Fernandes Dias,55,Vestuário,2012-10-10,0.025,120000
+181,Daniel Fernandes Rocha,55,Eletrodomésticos,2021-04-10,0.02,40000
+182,Sandra Barbosa Oliveira,56,Vestuário,2017-02-17,0.015,40000
+183,Vanessa Alves Freitas,56,Eletrônicos,2012-05-30,0.02,100000
+184,Daniel Ramos Martins,56,Eletrônicos,2013-09-12,0.015,100000
+185,Gabriel Silva Gomes,56,Casa e Utilidades,2021-05-30,0.01,60000
+186,Gabriel Santos Costa,56,Vestuário,2012-03-21,0.015,80000
+187,Patrícia Barbosa Dias,56,Vestuário,2023-10-16,0.02,120000
+188,Lucas Lopes Rodrigues,57,Eletrodomésticos,2018-12-17,0.015,100000
+189,Fernanda Silva Alves,57,Eletrodomésticos,2021-02-04,0.01,100000
+190,André Vieira Lopes,57,Eletrônicos,2013-10-04,0.015,80000
+191,Gustavo Nunes Rocha,57,Eletrodomésticos,2022-04-19,0.01,100000
+192,Larissa Ribeiro Barbosa,57,Vestuário,2012-09-04,0.015,120000
+193,Luciana Lima Ribeiro,57,Eletrônicos,2018-10-09,0.015,100000
+194,Vanessa Teixeira Nascimento,58,Eletrodomésticos,2012-08-15,0.02,100000
+195,Priscila Alves Oliveira,58,Casa e Utilidades,2017-11-09,0.01,60000
+196,Gustavo Lima Rocha,59,Casa e Utilidades,2017-01-28,0.02,60000
+197,Carla Almeida Marques,59,Eletrônicos,2017-01-16,0.015,40000
+198,Débora Martins Ribeiro,59,Casa e Utilidades,2017-10-22,0.01,120000
+199,Gabriel Gomes Machado,59,Vestuário,2014-07-05,0.02,60000
+200,Eduardo Mendes Santos,59,Eletrônicos,2014-05-03,0.025,40000
+201,Luciana Barbosa Almeida,59,Eletrônicos,2017-03-24,0.01,80000
+202,Gustavo Lima Silva,60,Casa e Utilidades,2022-04-19,0.02,80000
+203,Gabriela Teixeira Lopes,60,Casa e Utilidades,2019-10-27,0.01,60000

@@ -1,0 +1,61 @@
+id_loja,nome_loja,formato,cidade,uf,regiao,area_m2,data_abertura
+1,Vale Verde Supermercado São Paulo,Supermercado,São Paulo,SP,Sudeste,4950,2006-01-02
+2,Vale Verde Hipermercado Campinas,Hipermercado,Campinas,SP,Sudeste,11950,2020-07-15
+3,Vale Verde Supermercado Santos,Supermercado,Santos,SP,Sudeste,4950,2011-02-10
+4,Vale Verde Hipermercado Ribeirão Preto,Hipermercado,Ribeirão Preto,SP,Sudeste,13250,2010-06-02
+5,Vale Verde Express Rio de Janeiro,Express,Rio de Janeiro,RJ,Sudeste,750,2005-10-25
+6,Vale Verde Express Niterói,Express,Niterói,RJ,Sudeste,550,2014-12-15
+7,Vale Verde Hipermercado Belo Horizonte,Hipermercado,Belo Horizonte,MG,Sudeste,12650,2009-09-29
+8,Vale Verde Hipermercado Uberlândia,Hipermercado,Uberlândia,MG,Sudeste,9900,2009-01-21
+9,Vale Verde Atacarejo Vitória,Atacarejo,Vitória,ES,Sudeste,9400,2016-06-27
+10,Vale Verde Hipermercado Curitiba,Hipermercado,Curitiba,PR,Sul,9850,2016-05-07
+11,Vale Verde Supermercado Londrina,Supermercado,Londrina,PR,Sul,2650,2007-06-26
+12,Vale Verde Supermercado Porto Alegre,Supermercado,Porto Alegre,RS,Sul,2750,2007-03-04
+13,Vale Verde Atacarejo Caxias do Sul,Atacarejo,Caxias do Sul,RS,Sul,7800,2009-02-11
+14,Vale Verde Express Florianópolis,Express,Florianópolis,SC,Sul,700,2018-06-02
+15,Vale Verde Express Joinville,Express,Joinville,SC,Sul,500,2009-07-12
+16,Vale Verde Supermercado Salvador,Supermercado,Salvador,BA,Nordeste,4500,2012-03-09
+17,Vale Verde Hipermercado Feira de Santana,Hipermercado,Feira de Santana,BA,Nordeste,9500,2007-03-08
+18,Vale Verde Express Recife,Express,Recife,PE,Nordeste,600,2008-02-14
+19,Vale Verde Hipermercado Fortaleza,Hipermercado,Fortaleza,CE,Nordeste,10000,2016-04-28
+20,Vale Verde Hipermercado Natal,Hipermercado,Natal,RN,Nordeste,11300,2017-11-18
+21,Vale Verde Hipermercado João Pessoa,Hipermercado,João Pessoa,PB,Nordeste,9100,2019-09-17
+22,Vale Verde Supermercado Maceió,Supermercado,Maceió,AL,Nordeste,4850,2014-06-02
+23,Vale Verde Supermercado São Luís,Supermercado,São Luís,MA,Nordeste,4800,2009-09-16
+24,Vale Verde Hipermercado Teresina,Hipermercado,Teresina,PI,Nordeste,12150,2012-06-11
+25,Vale Verde Hipermercado Brasília,Hipermercado,Brasília,DF,Centro-Oeste,11150,2007-08-27
+26,Vale Verde Supermercado Goiânia,Supermercado,Goiânia,GO,Centro-Oeste,4350,2009-02-02
+27,Vale Verde Supermercado Campo Grande,Supermercado,Campo Grande,MS,Centro-Oeste,3650,2013-03-05
+28,Vale Verde Supermercado Cuiabá,Supermercado,Cuiabá,MT,Centro-Oeste,4700,2018-04-11
+29,Vale Verde Supermercado Manaus,Supermercado,Manaus,AM,Norte,2650,2009-05-26
+30,Vale Verde Express Belém,Express,Belém,PA,Norte,500,2011-03-17
+31,Vale Verde Express Ribeirão Preto,Express,Ribeirão Preto,SP,Sudeste,600,2005-08-22
+32,Vale Verde Hipermercado Goiânia,Hipermercado,Goiânia,GO,Centro-Oeste,11900,2005-09-25
+33,Vale Verde Express São Luís,Express,São Luís,MA,Nordeste,750,2014-04-13
+34,Vale Verde Atacarejo Salvador,Atacarejo,Salvador,BA,Nordeste,8850,2021-05-27
+35,Vale Verde Supermercado Belo Horizonte,Supermercado,Belo Horizonte,MG,Sudeste,4850,2014-10-10
+36,Vale Verde Supermercado Manaus 2,Supermercado,Manaus,AM,Norte,4600,2005-07-09
+37,Vale Verde Supermercado Florianópolis,Supermercado,Florianópolis,SC,Sul,4750,2014-10-01
+38,Vale Verde Express Curitiba,Express,Curitiba,PR,Sul,550,2007-01-18
+39,Vale Verde Hipermercado Goiânia 2,Hipermercado,Goiânia,GO,Centro-Oeste,12150,2016-10-04
+40,Vale Verde Supermercado Niterói,Supermercado,Niterói,RJ,Sudeste,4200,2012-11-30
+41,Vale Verde Atacarejo Fortaleza,Atacarejo,Fortaleza,CE,Nordeste,8400,2011-03-06
+42,Vale Verde Hipermercado Rio de Janeiro,Hipermercado,Rio de Janeiro,RJ,Sudeste,11600,2008-07-13
+43,Vale Verde Supermercado Rio de Janeiro,Supermercado,Rio de Janeiro,RJ,Sudeste,3800,2007-12-29
+44,Vale Verde Supermercado Fortaleza,Supermercado,Fortaleza,CE,Nordeste,3500,2010-09-11
+45,Vale Verde Atacarejo Ribeirão Preto,Atacarejo,Ribeirão Preto,SP,Sudeste,6500,2012-08-24
+46,Vale Verde Hipermercado Porto Alegre,Hipermercado,Porto Alegre,RS,Sul,8600,2014-08-23
+47,Vale Verde Supermercado Joinville,Supermercado,Joinville,SC,Sul,2500,2016-09-15
+48,Vale Verde Express Santos,Express,Santos,SP,Sudeste,550,2021-04-10
+49,Vale Verde Supermercado Fortaleza 2,Supermercado,Fortaleza,CE,Nordeste,3400,2005-07-21
+50,Vale Verde Hipermercado Florianópolis,Hipermercado,Florianópolis,SC,Sul,13750,2020-11-27
+51,Vale Verde Supermercado Salvador 2,Supermercado,Salvador,BA,Nordeste,3100,2014-07-15
+52,Vale Verde Hipermercado Belo Horizonte 2,Hipermercado,Belo Horizonte,MG,Sudeste,9250,2006-04-04
+53,Vale Verde Supermercado Vitória,Supermercado,Vitória,ES,Sudeste,2600,2019-09-24
+54,Vale Verde Hipermercado Porto Alegre 2,Hipermercado,Porto Alegre,RS,Sul,8650,2019-07-01
+55,Vale Verde Hipermercado Curitiba 2,Hipermercado,Curitiba,PR,Sul,11900,2009-11-24
+56,Vale Verde Hipermercado Recife,Hipermercado,Recife,PE,Nordeste,10200,2007-11-08
+57,Vale Verde Hipermercado Joinville,Hipermercado,Joinville,SC,Sul,11700,2010-02-10
+58,Vale Verde Supermercado Vitória 2,Supermercado,Vitória,ES,Sudeste,2750,2018-10-14
+59,Vale Verde Hipermercado São Paulo,Hipermercado,São Paulo,SP,Sudeste,12550,2020-08-09
+60,Vale Verde Supermercado São Luís 2,Supermercado,São Luís,MA,Nordeste,3150,2010-01-13
